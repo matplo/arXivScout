@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "path": "reports/2026-11-29.html",
+  "summary": "No eligible new papers verified in the requested 24-hour window. Accessible arXiv new listings for nuclear theory and HEP experiment remain dated 26 November; this is a coverage limitation, not proof that no relevant submissions exist.",
+  "keywords": [
+    "arXiv availability",
+    "coverage gap"
+  ],
+  "arxiv_ids": [],
+  "total_paper_count": 0,
+  "represented_categories": [],
+  "strongest_paper_summary": "No verified eligible selection",
+  "caution_count": 0,
+  "papers": []
+}
