@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-30",
+  "path": "reports/2026-11-30.html",
+  "summary": "Monday announcement selections: identified-hadron pp reference data, oxygen-oxygen jet substructure, nonequilibrium radiation, and controlled jet-model interpretability. Submitted November 25-27, outside the literal 24-hour window.",
+  "keywords": [
+    "RHIC pp baseline",
+    "oxygen jet substructure",
+    "nonequilibrium radiation",
+    "jet interpretability"
+  ],
+  "arxiv_ids": [
+    "2611.35177",
+    "2611.36569",
+    "2611.37902",
+    "2611.35801"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Experiment",
+    "Phenomenology",
+    "Theory",
+    "AI/ML use"
+  ],
+  "strongest_paper_summary": "BRAHMS identified-hadron measurements and a controlled Particle Transformer interpretability audit.",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2611.35177",
+      "title": "Production of identified charged hadrons vs. transverse momentum and rapidity in pp collisions at sqrt(s) = 62.4 and 200 GeV",
+      "authors": "BRAHMS Collaboration: I. Arsene, I. G. Bearden, C. Besliu, et al. (29 authors)",
+      "category": "Experiment",
+      "tags": [
+        "RHIC",
+        "identified hadrons",
+        "pp baseline",
+        "baryon transport"
+      ],
+      "abstract": "BRAHMS measures identified pion, kaon and proton spectra across mid to forward rapidity in pp collisions at 62.4 and 200 GeV, extracting yields and mean transverse momenta. Net-proton rapidity densities exhibit longitudinal scaling and are consistent with a baryon-junction contribution.",
+      "summary": "Broad rapidity coverage supplies a valuable proton-proton reference for RHIC nuclear collisions and baryon-transport studies. The baryon-junction interpretation is consistent with a model, not a unique experimental identification.",
+      "assessment": "strong",
+      "arxiv_id": "2611.35177",
+      "short_authors": "BRAHMS Collaboration: I. Arsene, I. G. Bearden, C. Besliu, et al. (29 authors)"
+    },
+    {
+      "id": "2611.36569",
+      "title": "A Breath of Fresh Air for Molière: Elastic Scatterings in OO Collisions",
+      "authors": "Arjun Srinivasan Kudinoor, Arthur Yi-Ting Lin, Daniel Pablos, Krishna Rajagopal",
+      "category": "Phenomenology",
+      "tags": [
+        "oxygen collisions",
+        "jet quenching",
+        "Molière scattering",
+        "energy correlators"
+      ],
+      "abstract": "Hybrid Model calculations relate rare large-angle jet-parton scatterings to oxygen-oxygen charged-particle suppression and predict modifications of Soft Drop angles and large-angle energy-energy correlations relative to pp.",
+      "summary": "The proposed observables give an actionable test of short-distance QGP structure. The results are model-based conference proceedings, and the strong claim of model-independent evidence requires testing alternative mechanisms, backgrounds and experimental uncertainties; the authors vary track thresholds to test wake contamination.",
+      "assessment": "mixed",
+      "arxiv_id": "2611.36569",
+      "short_authors": "Arjun Srinivasan Kudinoor, Arthur Yi-Ting Lin, Daniel Pablos, Krishna Rajagopal"
+    },
+    {
+      "id": "2611.37902",
+      "title": "How the nonequilibrium initial stages influence medium-induced radiation",
+      "authors": "Florian Lindenbauer",
+      "category": "Theory",
+      "tags": [
+        "nonequilibrium QCD",
+        "kinetic theory",
+        "medium-induced radiation",
+        "jet quenching"
+      ],
+      "abstract": "QCD kinetic theory of a Bjorken-expanding nonequilibrium plasma determines a jet-medium potential used in an improved opacity expansion. The resulting gluon radiation spectrum differs from a Landau-matched equilibrium comparison, including for large systems.",
+      "summary": "The equilibrium comparison isolates a meaningful early-time modeling assumption for jet quenching. It is a short proceedings contribution with simplified expansion and no direct experimental validation, so its quantitative generality remains open.",
+      "assessment": "mixed",
+      "arxiv_id": "2611.37902",
+      "short_authors": "Florian Lindenbauer"
+    },
+    {
+      "id": "2611.35801",
+      "title": "What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls",
+      "authors": "Neeraj, Amal Sarkar",
+      "category": "AI/ML use",
+      "tags": [
+        "jet tagging",
+        "interpretability",
+        "null controls",
+        "infrared collinear safety"
+      ],
+      "abstract": "Sparse autoencoders, concept erasure and null controls probe a Particle Transformer trained on simulated JetClass jets. The authors find population-level physics alignment but no individually reproducible latent satisfying their combined tests, and report sensitivity to soft and collinear modifications.",
+      "summary": "Controls and negative results make this a useful interpretability audit for jet taggers, including possible heavy-ion applications. Evidence is restricted to a simulated dataset and one architecture; concept erasure tests linear extractability and does not establish detector-level or heavy-ion transfer.",
+      "assessment": "strong",
+      "arxiv_id": "2611.35801",
+      "short_authors": "Neeraj, Amal Sarkar"
+    }
+  ]
+}
