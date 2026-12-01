@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-01",
+  "path": "reports/2026-12-01.html",
+  "summary": "Light-ion nuclear structure and pre-equilibrium sensitivity; early dilepton flow; Lorentz-equivariant, mass-shell-constrained jet generation. Latest announcement batch, submitted November 27-29, outside the literal 24-hour submission window.",
+  "keywords": [
+    "light-ion flow",
+    "nuclear structure",
+    "dilepton chronometry",
+    "jet generation",
+    "flow matching"
+  ],
+  "arxiv_ids": [
+    "2611.38106",
+    "2611.38454",
+    "2611.39235"
+  ],
+  "total_paper_count": 3,
+  "represented_categories": [
+    "Phenomenology",
+    "AI/ML use"
+  ],
+  "strongest_paper_summary": "Light-ion flow ratios offer a controlled model comparison; JetFUEL tests physics-informed jet generation against a standard baseline.",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2611.38106",
+      "title": "Signatures of nuclear structure and pre-equilibrium dynamics in O+O and Ne+Ne collisions at sqrt(sNN) = 5.36 TeV",
+      "authors": "Bithika Karmakar, Iurii Karpenko",
+      "category": "Phenomenology",
+      "tags": [
+        "light-ion collisions",
+        "nuclear structure",
+        "flow correlations",
+        "pre-equilibrium"
+      ],
+      "abstract": "TRENTo, VISHNew and UrQMD simulations compare Woods-Saxon, NLEFT and PGCM nuclear configurations in O+O and Ne+Ne. The Ne/O elliptic-flow ratio and difference in flow-mean-pT correlations are comparatively insensitive to the tested pre-equilibrium evolution, unlike individual observables and the triangular-flow ratio.",
+      "summary": "A focused comparison identifies potentially robust nuclear-structure observables. Stability is demonstrated within a particular model and tested pre-equilibrium prescriptions, not all plausible medium models; experimental precision and other systematics remain to be established.",
+      "assessment": "mixed",
+      "arxiv_id": "2611.38106",
+      "short_authors": "Bithika Karmakar, Iurii Karpenko"
+    },
+    {
+      "id": "2611.38454",
+      "title": "Chronoscoping Anisotropic Flow in the Quark-Gluon Plasma with Dileptons",
+      "authors": "Fu Ma, Wen-Hao Zhou, Kai-Jia Sun, Chi Yang, Che Ming Ko, Yu-Gang Ma, Zhangbu Xu",
+      "category": "Phenomenology",
+      "tags": [
+        "dileptons",
+        "elliptic flow",
+        "early QGP",
+        "transport"
+      ],
+      "abstract": "Transport simulations of Ru+Ru and Zr+Zr at 200 GeV suggest intermediate-mass dilepton radiation is dominated by early QGP emission and that dilepton elliptic flow depends on partonic flow and temperature.",
+      "summary": "Mass-differential dilepton flow could constrain the time development of the plasma, an important observable-level idea. The timing and correlations are simulation-dependent and must be tested against competing dilepton sources, detector acceptance, uncertainties and experimental feasibility.",
+      "assessment": "mixed",
+      "arxiv_id": "2611.38454",
+      "short_authors": "Fu Ma, Wen-Hao Zhou, Kai-Jia Sun, Chi Yang, Che Ming Ko, Yu-Gang Ma, Zhangbu Xu"
+    },
+    {
+      "id": "2611.39235",
+      "title": "JetFUEL: A physics-informed recipe for particle cloud generation with flow matching",
+      "authors": "Arjun Sharma, Zichun Hao, Raghav Kansal, Abhijith Gandrakota, Jennifer Ngadiuba, Maria Spiropulu",
+      "category": "AI/ML use",
+      "tags": [
+        "jet generation",
+        "Lorentz equivariance",
+        "flow matching",
+        "mass shell"
+      ],
+      "abstract": "JetFUEL combines a Lorentz-equivariant velocity field with Riemannian flow matching on a regulated mass-shell hyperboloid and conditional generation. A single 0.6-million-parameter model achieves MPGAN-level fidelity on standard JetNet metrics for gluon, light-quark and top jets.",
+      "summary": "A concrete generative simulation approach with physical constraints, baseline comparison and released code. JetNet-level agreement is not proof of event-level conservation, detector fidelity or transfer to high-multiplicity heavy-ion backgrounds; those applications require new validation.",
+      "assessment": "mixed",
+      "arxiv_id": "2611.39235",
+      "short_authors": "Arjun Sharma, Zichun Hao, Raghav Kansal, Abhijith Gandrakota, Jennifer Ngadiuba, Maria Spiropulu"
+    }
+  ]
+}
