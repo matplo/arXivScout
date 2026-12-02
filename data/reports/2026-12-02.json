@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-02",
+  "path": "reports/2026-12-02.html",
+  "summary": "Energy-correlator theory and medium-sensitive jet substructure; higher-order transverse-momentum fluctuations; generator-dependent jet-tagging adaptation. The latest December 2 listing includes submissions from November 30 and December 1, outside a literal 24-hour submission window.",
+  "keywords": [
+    "energy correlators",
+    "jet-medium interactions",
+    "transverse-momentum cumulants",
+    "generator adaptation",
+    "Fisher steering"
+  ],
+  "arxiv_ids": [
+    "2612.00729",
+    "2612.00088",
+    "2612.00207",
+    "2612.00181"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Theory",
+    "Phenomenology",
+    "AI/ML use"
+  ],
+  "strongest_paper_summary": "The energy-correlator review gives a broad scientific reference; Fisher steering offers a well-controlled simulation-to-simulation adaptation study.",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.00729",
+      "title": "Imaging Confinement, Matter, and Spin: A Review of Applications of Energy Correlators in Nuclear Physics",
+      "authors": "Xiaohui Liu, Ian Moult, Hua Xing Zhu",
+      "category": "Theory",
+      "tags": [
+        "energy correlators",
+        "jet quenching",
+        "hot and cold nuclear matter",
+        "QCD"
+      ],
+      "abstract": "A review of energy correlators and their applications to confinement, hot and cold nuclear matter, hadron structure, spin, saturation, heavy flavor and neutron-rich systems.",
+      "summary": "A broad, technically grounded guide links the theoretical structure of energy correlators to heavy-ion, proton-nucleus and electron-nucleus observables. Particularly useful for connecting jet angular scales to medium effects and placing measurements in a wider QCD context.",
+      "assessment": "strong",
+      "critical": "This is a review rather than a new measurement or independent validation of a medium effect. Its breadth is valuable but specific interpretations still require observable- and experiment-level scrutiny.",
+      "arxiv_id": "2612.00729",
+      "short_authors": "Xiaohui Liu, Ian Moult, Hua Xing Zhu"
+    },
+    {
+      "id": "2612.00088",
+      "title": "Superstatistics of Temperature fluctuations with transverse momentum cumulants in relativistic collisions",
+      "authors": "Sadhana Dash",
+      "category": "Phenomenology",
+      "tags": [
+        "mean transverse momentum",
+        "higher cumulants",
+        "temperature fluctuations",
+        "nonflow"
+      ],
+      "abstract": "A superstatistical framework uses higher-order mean-pT cumulant ratios to distinguish candidate distributions of effective temperature fluctuations, including finite acceptance and response corrections in a blast-wave model.",
+      "summary": "Under independent emission at a shared effective temperature, third- and fourth-order normalized ratios distinguish gamma, lognormal and inverse-gamma cases in the weak-fluctuation limit. The paper also compares related expectations with published ALICE data and proposes identified-particle and light-ion tests.",
+      "assessment": "mixed",
+      "critical": "The analytic observables and explicit source-number and nonlinear-response corrections are useful, but nonflow, emission-kernel assumptions and finite statistics can confound interpretation. An effective temperature is not proof of thermalization.",
+      "arxiv_id": "2612.00088",
+      "short_authors": "Sadhana Dash"
+    },
+    {
+      "id": "2612.00207",
+      "title": "In-medium scale evolution of energy correlators for heavy-ion phenomenology",
+      "authors": "Bianka Meçaj",
+      "category": "Phenomenology",
+      "tags": [
+        "energy-energy correlators",
+        "jet-medium interactions",
+        "small systems",
+        "leading-log resummation"
+      ],
+      "abstract": "Using soft-collinear effective theory with Glauber gluons, the author studies first-order opacity medium effects in energy correlator evolution, comparing p-Pb predictions with preliminary ALICE measurements and presenting O-O predictions.",
+      "summary": "The calculation identifies an interference scale separating medium-modified and vacuum-like angular evolution and predicts small-angle suppression in small systems. It provides a potentially testable connection between jet substructure and in-medium radiation.",
+      "assessment": "mixed",
+      "critical": "This is a six-page conference proceeding based on arXiv:2512.11952, not an independent new calculation. First-order opacity, leading-log accuracy and preliminary data limit any claim that a medium effect has been established.",
+      "arxiv_id": "2612.00207",
+      "short_authors": "Bianka Meçaj"
+    },
+    {
+      "id": "2612.00181",
+      "title": "Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering",
+      "authors": "Aritra Bal, Markus Klute, Michael Spannowsky",
+      "category": "AI/ML use",
+      "tags": [
+        "jet tagging",
+        "generator dependence",
+        "Fisher information",
+        "domain adaptation"
+      ],
+      "abstract": "Fisher-based layer selection and weight-space steering adapt simulated quark-gluon jet taggers between Herwig and Pythia. For ParticleNet, five directions recover much of the improvement from conventional fine-tuning.",
+      "summary": "The authors compare two architectures, random directions and fine-tuning baselines. For ParticleNet, five steering directions recover about half the target AUC gap with 10,000 labeled target jets, with source-domain performance sometimes reduced.",
+      "assessment": "strong",
+      "critical": "The careful controls and bidirectional generator tests are strengths. Layer scouting additionally uses 100,000 labeled target validation jets; labeled simulation is not equivalent to labeled collision data, and transfer to heavy-ion backgrounds or detector-level shifts remains untested.",
+      "arxiv_id": "2612.00181",
+      "short_authors": "Aritra Bal, Markus Klute, Michael Spannowsky"
+    }
+  ]
+}
