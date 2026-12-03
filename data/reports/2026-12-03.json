@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "path": "reports/2026-12-03.html",
+  "summary": "Lattice QCD critical-point tests, resonance uncertainties in low-pT pion spectra, and regularized femtoscopic source reconstruction. No physics-ML paper in the checked listings met the selection threshold.",
+  "keywords": [
+    "critical endpoint",
+    "lattice QCD",
+    "low-pT pions",
+    "femtoscopy"
+  ],
+  "arxiv_ids": [
+    "2612.03935",
+    "2612.04065",
+    "2612.03280"
+  ],
+  "total_paper_count": 3,
+  "represented_categories": [
+    "Theory",
+    "Phenomenology",
+    "Experiment"
+  ],
+  "strongest_paper": "2612.03935: lattice critical-point search",
+  "caution_count": 0,
+  "papers": [
+    {
+      "arxiv_id": "2612.03935",
+      "title": "QCD equation of state and search for a critical endpoint at T=108 MeV",
+      "authors": "D. A. Clarke, H.-T. Ding, J.-B. Gu, S.-T. Li, Swagato Mukherjee, P. Petreczky, C. Schmidt, H.-T. Shu, K.-F. Ye",
+      "category": "Theory",
+      "tags": [
+        "lattice QCD",
+        "critical endpoint",
+        "baryon susceptibility"
+      ],
+      "abstract": "Physical-mass lattice QCD at 108 MeV and 24 imaginary chemical potentials yields susceptibilities through fourth order. Hadron-gas fits and Padé approximants provide no unambiguous critical-point signal; continuation uncertainties grow at large chemical potential.",
+      "summary": "A careful critical-point search with comparisons to hadron-gas mock data.",
+      "assessment": "Promising controlled analysis, but one coarse lattice spacing and one temperature preclude general conclusions or exclusion of a critical point."
+    },
+    {
+      "arxiv_id": "2612.04065",
+      "title": "Quantifying the thermal resonance contribution to the low-pT pion yield in heavy-ion collisions at the LHC",
+      "authors": "Tim Weinreich, Rossana Facen, Federica Capellino, Andrea Dubla, Silvia Masciocchi, Ilya Selyuzhenkov",
+      "category": "Phenomenology",
+      "tags": [
+        "low-pT pions",
+        "resonance decays",
+        "Pb-Pb"
+      ],
+      "abstract": "The authors vary resonance masses, branching ratios, and particle lists within TRENTo, FluiduM and FastReso for central 2.76 TeV Pb-Pb. These variations account for only part of the low-momentum pion discrepancy.",
+      "summary": "Simultaneous resonance mass variations reduce a reported 15% integrated excess by about two percentage points.",
+      "assessment": "A focused systematic test, limited to the chosen model, collision energy, centrality and resonance uncertainties; it does not establish the missing mechanism."
+    },
+    {
+      "arxiv_id": "2612.03280",
+      "title": "Model-Independent Reconstruction of the Proton-Proton Source Function via Regularized Inversion",
+      "authors": "Ao-Sheng Xiong, Qi-Wei Yuan, Duo-Lun Ge, Ming-Zhu Liu, Fu-Sheng Yu, Zhi-Wei Liu, Li-Sheng Geng",
+      "category": "Experiment",
+      "tags": [
+        "femtoscopy",
+        "source imaging",
+        "regularized inversion",
+        "ALICE"
+      ],
+      "abstract": "Tikhonov inversion of ALICE proton-pair correlations yields effective radial sources in pp and Pb-Pb without an assumed Gaussian source shape. Non-Gaussian tails appear, while Gaussian sources remain compatible with current data.",
+      "summary": "A data-based benchmark for source-shape uncertainties with bootstrap errors and comparisons of two interaction kernels.",
+      "assessment": "Useful, but not fully model-independent: smoothing, boundary conditions, interaction kernels and feed-down matter. Tails are not required by correlations at current precision."
+    }
+  ]
+}
