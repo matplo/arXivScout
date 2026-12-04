@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-04",
+  "path": "reports/2026-12-04.html",
+  "summary": "Jet energy-energy correlators, medium response and mass-dependent quenching; covariant nonequilibrium jet broadening; neural reconstruction and simulation-based frequentist inference.",
+  "keywords": [
+    "jet energy-energy correlators",
+    "quark-gluon plasma",
+    "nonequilibrium transport",
+    "heavy flavor",
+    "simulation-based inference"
+  ],
+  "arxiv_ids": [
+    "2612.05846",
+    "2612.06091",
+    "2612.06087",
+    "2612.05582"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Phenomenology",
+    "Theory",
+    "AI/ML in physics"
+  ],
+  "strongest_paper": "2612.05846: data-confronted jet energy-energy correlator phenomenology",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.05846",
+      "title": "Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching",
+      "authors": [
+        "Wen-Jing Xing",
+        "Shanshan Cao",
+        "Guang-You Qin"
+      ],
+      "category": "Phenomenology",
+      "tags": [
+        "jet energy-energy correlators",
+        "LBT",
+        "heavy flavor",
+        "medium response"
+      ],
+      "abstract": "Linear Boltzmann transport matched to a vacuum shower at 2 GeV is compared with CMS and ALICE jet energy-energy correlators; the authors separate selection, energy-loss and medium-response effects and predict D- and B-tagged jet modifications.",
+      "summary": "The calculation describes measured EEC modifications across jet sizes and momentum intervals and predicts weaker modifications for heavy-flavor tagged jets.",
+      "assessment": "Strong relevance and direct comparison to two experiments, but mechanisms and flavor predictions are model dependent; agreement does not uniquely establish their decomposition.",
+      "label": "strong",
+      "arxiv_id": "2612.05846",
+      "short_authors": "Wen-Jing Xing, Shanshan Cao, Guang-You Qin",
+      "author_count": 3,
+      "arxiv_url": "https://arxiv.org/abs/2612.05846"
+    },
+    {
+      "id": "2612.06091",
+      "title": "Covariant Jet Momentum Broadening in QCD Effective Kinetic Theory",
+      "authors": [
+        "Isabella Danhoni",
+        "Nicki Mullins",
+        "Jorge Noronha"
+      ],
+      "category": "Theory",
+      "tags": [
+        "jet broadening",
+        "covariant transport tensor",
+        "nonequilibrium QGP"
+      ],
+      "abstract": "The authors derive a covariant momentum-diffusion tensor from QCD kinetic theory, calculate nonequilibrium corrections and discuss implementation in jet-quenching simulations.",
+      "summary": "A tensor formulation extends the scalar jet-quenching coefficient to anisotropic, flowing media.",
+      "assessment": "A useful theoretical framework for early-time jet evolution, but this short conference contribution uses kinetic theory and a 14-moment approximation; it does not establish phenomenological improvement against data.",
+      "label": "mixed",
+      "arxiv_id": "2612.06091",
+      "short_authors": "Isabella Danhoni, Nicki Mullins, Jorge Noronha",
+      "author_count": 3,
+      "arxiv_url": "https://arxiv.org/abs/2612.06091"
+    },
+    {
+      "id": "2612.06087",
+      "title": "Reconstruction of b-Hadron Semileptonic Decays: Analytical Approximation vs. Machine Learning",
+      "authors": [
+        "Yevgeny Kats",
+        "Rubin Naim",
+        "David Uzan"
+      ],
+      "category": "AI/ML in physics",
+      "tags": [
+        "beauty hadrons",
+        "neutrino reconstruction",
+        "transformer",
+        "spin correlations"
+      ],
+      "abstract": "A fully connected network and a transformer are compared with an analytical approximation for neutrino reconstruction in simulated semileptonic Lambda_b decays, using polarization and spin-correlation sensitivity as metrics.",
+      "summary": "Neural networks recover substantial sensitivity; the authors report up to an order-of-magnitude reduction in required events for selected spin correlations compared with their analytic baseline.",
+      "assessment": "Meaningful physics-level baseline and detector smearing, but no simulated pileup or backgrounds, full detector simulation, generator variation or systematic uncertainties. Transfer to heavy-ion environments remains speculative.",
+      "label": "mixed",
+      "arxiv_id": "2612.06087",
+      "short_authors": "Yevgeny Kats, Rubin Naim, David Uzan",
+      "author_count": 3,
+      "arxiv_url": "https://arxiv.org/abs/2612.06087"
+    },
+    {
+      "id": "2612.05582",
+      "title": "Exploring the interplay between focused tests and neural simulation-based inference in particle physics",
+      "authors": [
+        "Chandramauli Agrawal",
+        "Saranya Samik Ghosh",
+        "Aishik Ghosh"
+      ],
+      "category": "AI/ML in physics",
+      "tags": [
+        "simulation-based inference",
+        "focused tests",
+        "frequentist coverage",
+        "Higgs"
+      ],
+      "abstract": "The study compares histogram and neural simulation-based inference with ordinary likelihood-ratio and focused test statistics for a simulated off-shell Higgs measurement.",
+      "summary": "The focused neural construction produces 16% shorter 95% intervals than the neural likelihood-ratio baseline in the studied settings, using pseudo-experiment calibration.",
+      "assessment": "The four-way comparison is a useful design; the single-parameter study excludes systematic uncertainties, and focusing shifts sensitivity away from other parameter values. Heavy-ion use needs realistic nuisance parameters and coverage tests.",
+      "label": "mixed",
+      "arxiv_id": "2612.05582",
+      "short_authors": "Chandramauli Agrawal, Saranya Samik Ghosh, Aishik Ghosh",
+      "author_count": 3,
+      "arxiv_url": "https://arxiv.org/abs/2612.05582"
+    }
+  ]
+}
