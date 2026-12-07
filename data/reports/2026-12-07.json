@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "path": "reports/2026-12-07.html",
+  "summary": "Z-tagged energy-energy correlators, high-order net-proton fluctuations, electromagnetic hydrodynamic benchmarks, jet-source causality, and geometry-aware muon hit filtering. Papers were submitted on December 4 and announced December 7, outside a strict 24-hour submission window.",
+  "keywords": [
+    "Z-tagged energy correlators",
+    "net-proton cumulants",
+    "electromagnetic hydrodynamics",
+    "jet causality",
+    "muon hit filtering"
+  ],
+  "arxiv_ids": [
+    "2612.07686",
+    "2612.07579",
+    "2612.07631",
+    "2612.07796",
+    "2612.07334"
+  ],
+  "total_paper_count": 5,
+  "represented_categories": [
+    "Experiment",
+    "Theory",
+    "Phenomenology",
+    "AI/ML use"
+  ],
+  "strongest_paper": "CMS Z-tagged PbPb energy-energy correlators: centrality-dependent constraints on jet quenching and medium response.",
+  "caution_count": 0,
+  "papers": [
+    {
+      "title": "Energy-energy correlators in Z boson tagged PbPb and pp collisions at 5.02 TeV",
+      "short_authors": "CMS Collaboration (individual author count not verified)",
+      "arxiv_id": "2612.07686",
+      "category": "Experiment",
+      "abstract": "CMS measures charged-particle energy-energy correlations in Z-tagged PbPb and pp events at 5.02 TeV, studying angular separation and collision centrality. Central PbPb events differ significantly from pp, while peripheral results are compatible within uncertainty.",
+      "tags": [
+        "Z-tagged energy-energy correlators",
+        "PbPb",
+        "jet quenching",
+        "medium response"
+      ],
+      "assessment": "Strong experimental contribution, with event-mixing and centrality systematics studied and several jet-quenching models compared. The response interpretation remains model dependent; peripheral statistical uncertainties are large.",
+      "summary": "The first Z-tagged PbPb energy-energy correlator measurement compares matched-energy pp data with multiple centralities and charged-particle momentum thresholds. The comparison provides an experimentally useful constraint on shower modification and medium response without requiring a reconstructed jet."
+    },
+    {
+      "title": "Measurement of higher-order cumulants of the net-proton number in proton-proton collisions at 13 TeV at the LHC",
+      "short_authors": "ALICE Collaboration (individual author count not verified)",
+      "arxiv_id": "2612.07579",
+      "category": "Experiment",
+      "abstract": "ALICE reports normalized net-proton cumulants through sixth order versus multiplicity in 13 TeV pp collisions. A baryon-conserving statistical-hadronization calculation constrained by second-order data describes the results, whereas PYTHIA shows deviations.",
+      "tags": [
+        "net-proton cumulants",
+        "sixth order",
+        "baryon conservation",
+        "pp reference"
+      ],
+      "assessment": "Strong, with simulation closure and explicit systematic studies. The event-mixing volume-fluctuation correction dominates higher-order systematic uncertainty, and sixth-order precision limits model discrimination.",
+      "summary": "The sixth-order measurement supplies a small-system reference for fluctuation analyses and a test of baryon-number conservation. The positive sixth-order cumulant limits possible critical contributions only within the analysis acceptance and model assumptions."
+    },
+    {
+      "title": "Relativistic Viscous Hydrodynamics coupled to Electromagnetic Fields: Analytical Solutions and Numerical Benchmarks",
+      "short_authors": "Vinícius S. Franção, Jonatan de O. Sola, Kevin P. Pala, Frédérique Grassi, André V. Giannini, Gabriel S. Denicol",
+      "arxiv_id": "2612.07631",
+      "category": "Theory",
+      "abstract": "The authors derive electromagnetic field solutions on Bjorken and Gubser expanding flows and test a 3+1-dimensional viscous hydrodynamics and Maxwell solver against them. An idealized Gubser setup is then used to explore electromagnetic backreaction.",
+      "tags": [
+        "Maxwell hydrodynamics",
+        "Bjorken flow",
+        "Gubser flow",
+        "numerical benchmarks"
+      ],
+      "assessment": "Methodologically valuable benchmark study. Exact solutions neglect charge diffusion and field backreaction; the later backreaction example is idealized, not an observable-level demonstration for realistic collisions.",
+      "summary": "Analytical benchmarks and numerical tests give coupled field-fluid simulations useful verification targets. Backreaction can alter modeled energy density, flow and shear profiles."
+    },
+    {
+      "title": "Causality of jets coupled to relativistic viscous hydrodynamic simulations",
+      "short_authors": "Kevin P. Pala, Isaac Long, Isabella Danhoni, Surkhab Kaur Virk, Fernando Gardim, Christopher Plumberg, Jacquelyn Noronha-Hostler",
+      "arxiv_id": "2612.07796",
+      "category": "Phenomenology",
+      "abstract": "A real-time jet source is coupled to 3+1-dimensional viscous hydrodynamics for central O+O collisions. The authors examine two energy-loss prescriptions and find that the fraction of fluid near the jets satisfying sufficient causality conditions decreases.",
+      "tags": [
+        "jet-medium response",
+        "causality",
+        "O+O",
+        "viscous hydrodynamics"
+      ],
+      "assessment": "Worth reading as a methodological caution, not evidence that jets make the fluid acausal: affected cells are indeterminate under the conditions used. This is a short proceedings study with one collision system and no final wake observables.",
+      "summary": "The paper tests the consistency of jet-wake calculations in central oxygen collisions. Depending on the loss model, the guaranteed-causal fraction around jets falls by roughly a quarter or half at late times."
+    },
+    {
+      "title": "Compact Transformer Models for Muon Hit Filtering",
+      "short_authors": "Nadezhda Dobreva, Stefan Eder, Maria Carnesale, Rimsky Rojas Caballero, Sascha Caron, Verena Martinez Outschoorn, Oliver Kortner",
+      "arxiv_id": "2612.07334",
+      "category": "AI/ML use",
+      "abstract": "A compact transformer uses detector-location encoding and distance-masked attention to distinguish muon hits from background in an idealized ATLAS muon-spectrometer simulation. The reported event-level efficiency and background rejection are about 98% and 99%, respectively.",
+      "tags": [
+        "muon tracking",
+        "transformers",
+        "hit filtering",
+        "detector geometry"
+      ],
+      "assessment": "Promising but mixed: tests use simplified simulation, and a vanilla-transformer comparison does not establish superiority over operational reconstruction algorithms. FPGA latency, resource use and real-data robustness are not demonstrated.",
+      "summary": "Ablations quantify the benefit of geometry encoding and local attention, and the authors check downstream segment reconstruction. The approach could inform occupancy-heavy tracking and muon filtering in nuclear or heavy-ion experiments, subject to detector-specific retraining."
+    }
+  ]
+}
