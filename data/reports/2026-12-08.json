@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-08",
+  "path": "reports/2026-12-08.html",
+  "summary": "Photonuclear jet and heavy-flavour calculations at NLO plus parton shower; charm transport and freeze-out comparisons; thermal dilepton polarization; and benchmarks for weak-signal time-series inference.",
+  "keywords": [
+    "photonuclear UPC",
+    "NLO+PS",
+    "charm transport",
+    "dilepton polarization",
+    "weak-signal benchmarks"
+  ],
+  "arxiv_ids": [
+    "2612.11036",
+    "2612.11028",
+    "2612.11368",
+    "2612.10394"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Phenomenology",
+    "Theory",
+    "AI/ML in physics"
+  ],
+  "strongest_paper": "2612.11036",
+  "strongest_paper_summary": "NLO+parton-shower UPC predictions compared with ATLAS and CMS, with important residual discrepancies.",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.11036",
+      "title": "Photonuclear processes at the LHC at NLO+PS accuracy",
+      "authors": "Enrico Bothmann, Peter Meinzinger",
+      "category": "Phenomenology",
+      "tags": [
+        "ultraperipheral collisions",
+        "photonuclear jets",
+        "NLO+parton shower",
+        "nuclear PDFs"
+      ],
+      "abstract": "The authors calculate photonuclear jet and heavy-flavour production at next-to-leading order matched to parton showers, incorporating collision geometry, direct and resolved photons, and survival probabilities. They compare to ATLAS and CMS measurements and provide future predictions.",
+      "summary": "A practically useful NLO+parton-shower framework for UPC jets and D0 mesons, tested against LHC measurements.",
+      "assessment": "Strong and directly useful: the paper compares to multiple data sets, provides scale and PDF variations and run cards. An up-to-50% photon-going dijet deficit remains unexplained; the high-pT D0 prediction is also low. Scale uncertainties dominate and the proposed Sherpa 3.1 release is prospective.",
+      "rating": "strong",
+      "arxiv_id": "2612.11036",
+      "short_authors": "Enrico Bothmann, Peter Meinzinger",
+      "assessment_label": "strong"
+    },
+    {
+      "id": "2612.11028",
+      "title": "Müller-Israel-Stewart versus Langevin description of charm-quark transport in an expanding quark-gluon plasma",
+      "authors": "Ruwen Schulz, Federica Capellino, Silvia Masciocchi",
+      "category": "Theory",
+      "tags": [
+        "charm transport",
+        "Langevin",
+        "hydrodynamics",
+        "freeze-out"
+      ],
+      "abstract": "A systematic comparison tests hydrodynamic heavy-quark currents against Langevin transport on a common expanding central Pb-Pb background, including evolution and freeze-out spectra. Agreement depends strongly on the diffusion coefficient and out-of-equilibrium freeze-out prescription.",
+      "summary": "A controlled theory comparison identifies when a hydrodynamic charm description approximates Langevin transport and where freeze-out and initial-momentum memory matter.",
+      "assessment": "Strong methodological question and controlled common background. For temperature-dependent diffusion the Langevin spectrum can retain initial-condition memory; the idealized boost-invariant central geometry and lack of experimental calibration limit generalization.",
+      "rating": "strong",
+      "arxiv_id": "2612.11028",
+      "short_authors": "Ruwen Schulz, Federica Capellino, Silvia Masciocchi",
+      "assessment_label": "strong"
+    },
+    {
+      "id": "2612.11368",
+      "title": "The polarization of thermal dileptons emitted in high-energy heavy-ion collisions",
+      "authors": "Charles Gale, Han Gao, Xiang-Yu Wu, Greg Jackson, Sangyong Jeon",
+      "category": "Theory",
+      "tags": [
+        "thermal dileptons",
+        "polarization",
+        "NLO rates",
+        "early QGP"
+      ],
+      "abstract": "The authors discuss next-to-leading-order thermal emission rates and calculate polarization of dileptons from partonic sources as a function of mass and transverse momentum, exploring sensitivity to conditions in the early collision.",
+      "summary": "Dilepton polarization offers a potential additional handle on early hot-medium conditions beyond the yield.",
+      "assessment": "Interesting targeted observable, but this is a six-page conference contribution with partonic sources only. The abstract does not establish a full realistic background or experimental feasibility study; treat early-stage sensitivity as prospective.",
+      "rating": "mixed",
+      "arxiv_id": "2612.11368",
+      "short_authors": "Charles Gale, Han Gao, Xiang-Yu Wu, Greg Jackson, Sangyong Jeon",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.10394",
+      "title": "PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series",
+      "authors": "Benedict Armstrong, Jeroen Audenaert, Hannah P. Binney, et al. (26 authors; PhyTS Collaboration)",
+      "author_count": 26,
+      "category": "AI/ML in physics",
+      "tags": [
+        "weak-signal inference",
+        "time series",
+        "benchmark",
+        "detector noise"
+      ],
+      "abstract": "PhyTS brings together precision-physics time-series data and standardized tasks, splits, evaluation protocols and baselines for denoising, signal recovery and parameter inference across several physics domains.",
+      "summary": "A benchmark covering nonstationary and non-Gaussian noise can inform tests of learned detector-waveform reconstruction and weak-signal inference in HEP or nuclear experiments.",
+      "assessment": "A useful evaluation resource rather than a demonstrated heavy-ion solution. Transfer to collision detectors is a concrete hypothesis, not a result; realistic waveform data, detector shifts, downstream bias and uncertainty coverage must be tested.",
+      "rating": "mixed",
+      "arxiv_id": "2612.10394",
+      "short_authors": "Benedict Armstrong, Jeroen Audenaert, Hannah P. Binney, et al. (26 authors; PhyTS Collaboration)",
+      "assessment_label": "mixed"
+    }
+  ]
+}
