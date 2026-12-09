@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-09",
+  "path": "reports/2026-12-09.html",
+  "summary": "Directed-flow systematics across nuclear species; femtoscopic constraints on ultracentral sound-speed extraction; jet medium response in generalized correlators; microscopic hyperon polarization; and graph-based displaced-track reconstruction.",
+  "keywords": [
+    "directed flow",
+    "femtoscopy",
+    "jet medium response",
+    "hyperon polarization",
+    "graph tracking"
+  ],
+  "arxiv_ids": [
+    "2612.12831",
+    "2612.13128",
+    "2612.11915",
+    "2612.12741",
+    "2612.12836"
+  ],
+  "total_paper_count": 5,
+  "represented_categories": [
+    "Experiment",
+    "Theory",
+    "Phenomenology",
+    "AI/ML in physics"
+  ],
+  "strongest_paper": "2612.12831",
+  "strongest_paper_summary": "STAR measures system-size dependence of baryon and meson directed flow across several RHIC systems.",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.12831",
+      "title": "Measurement of System-Size Dependence of Baryon versus Meson Directed Flow at RHIC",
+      "authors": "B. E. Aboona, J. Adam, G. Agakishiev, et al. (392 authors; STAR Collaboration)",
+      "author_count": 392,
+      "category": "Experiment",
+      "tags": [
+        "directed flow",
+        "baryon stopping",
+        "system size",
+        "electromagnetic fields"
+      ],
+      "abstract": "STAR measures rapidity-dependent directed flow of charged pions, kaons, protons and antiprotons across U+U, Au+Au and Ru+Ru/Zr+Zr collisions. Proton-antiproton differences in mid-central collisions show a system-size ordering while meson differences are largely system independent. Hydrodynamic calculations with baryon transport and electromagnetic effects reproduce trends qualitatively.",
+      "summary": "A multi-system measurement places new constraints on baryon transport and charge-dependent directed flow.",
+      "assessment": "Strong direct experimental comparison with species and centrality controls. Model agreement is qualitative and the data do not uniquely isolate electromagnetic fields from baryon transport; the isobars are combined after being found consistent within uncertainty.",
+      "rating": "strong",
+      "arxiv_id": "2612.12831",
+      "short_authors": "B. E. Aboona, J. Adam, G. Agakishiev, et al. (392 authors; STAR Collaboration)",
+      "assessment_label": "strong"
+    },
+    {
+      "id": "2612.13128",
+      "title": "A femtoscopic knee as a test of the quark-gluon plasma speed of sound",
+      "authors": "Máté Csanád",
+      "category": "Theory",
+      "tags": [
+        "femtoscopy",
+        "speed of sound",
+        "ultracentral collisions",
+        "hydrodynamic scaling"
+      ],
+      "abstract": "Using dilation symmetry in boost-invariant perfect-fluid hydrodynamics, the author relates momentum-space multiplicity slopes to transverse-size correlations and proposes a femtoscopic-volume knee as an independent test of the assumptions behind sound-speed extraction.",
+      "summary": "A concrete HBT-volume measurement could test a key assumption in ultracentral sound-speed extractions.",
+      "assessment": "An interesting falsifiable analytical proposal, not a measurement or a new extraction. Perfect-fluid and boost-invariant assumptions, freeze-out and realistic experimental systematics require independent quantitative checks.",
+      "rating": "mixed",
+      "arxiv_id": "2612.13128",
+      "short_authors": "Máté Csanád",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.11915",
+      "title": "Generalized energy correlators as probe of medium response to jets",
+      "authors": "Liliana Apolinário, Andrey V. Sadofyev, Balbeer Singh",
+      "category": "Phenomenology",
+      "tags": [
+        "jet quenching",
+        "energy correlators",
+        "medium response",
+        "JEWEL"
+      ],
+      "abstract": "The authors use generalized energy correlators with continuously variable exponent to enhance sensitivity to soft, high-multiplicity medium response. An analytic model and JEWEL Z+jet simulations with and without recoils show increasing differences at smaller exponent.",
+      "summary": "Scanning the correlator exponent could separate soft response from perturbative jet modifications.",
+      "assessment": "A clear analytic argument supported by a generator comparison, but the model uses a simplified response and one generator. The R=1 Z+jet study does not establish robustness against detector effects, heavy-ion background subtraction or other medium models.",
+      "rating": "strong",
+      "arxiv_id": "2612.11915",
+      "short_authors": "Liliana Apolinário, Andrey V. Sadofyev, Balbeer Singh",
+      "assessment_label": "strong"
+    },
+    {
+      "id": "2612.12741",
+      "title": "Microscopic model for the global spin polarization of Λ hyperons in low-energy heavy-ion collisions",
+      "authors": "Yi-Liang Yin, Wen-Bo Dong, Dirk H. Rischke, Qun Wang",
+      "category": "Theory",
+      "tags": [
+        "lambda polarization",
+        "nonlocal scattering",
+        "spin orbit",
+        "low energy"
+      ],
+      "abstract": "A wave-packet calculation of nonlocal NN to NΛK scattering near threshold generates global Λ polarization through spin-orbit coupling. Calculations are compared with STAR Au+Au and HADES Ag+Ag measurements.",
+      "summary": "A microscopic, non-equilibrium mechanism offers an alternative perspective on low-energy hyperon polarization.",
+      "assessment": "Worth watching, but agreement with two experiments is not proof of a unique mechanism: the result depends on wave-packet width and nuclear geometry, and the approximations and lack of a full transport treatment limit the inference.",
+      "rating": "mixed",
+      "arxiv_id": "2612.12741",
+      "short_authors": "Yi-Liang Yin, Wen-Bo Dong, Dirk H. Rischke, Qun Wang",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.12836",
+      "title": "Advances in Low-Energy Particle Track Reconstruction with Interaction Graph Neural Networks at the PANDA Experiment",
+      "authors": "Nikolai in der Wiesche, Adeel Akram, on behalf of the PANDA collaboration",
+      "category": "AI/ML in physics",
+      "tags": [
+        "graph neural networks",
+        "tracking",
+        "displaced vertices",
+        "PANDA"
+      ],
+      "abstract": "An interaction graph neural network followed by graph segmentation reconstructs simulated PANDA hyperon decay tracks. Muon-only training gives 94.9% algorithm efficiency; mixed muon and hyperon training gives 96.6%, with 89.1% total efficiency and 11.9% clone rate.",
+      "summary": "Potential transfer to displaced and low-momentum track reconstruction in nuclear and heavy-ion detectors.",
+      "assessment": "The held-out event-type test is substantive, but simulation only. Algorithm efficiency requires at least six straw hits and is not overall efficiency; noise, secondary interactions, other tracker information and high-occupancy heavy-ion environments remain to be tested.",
+      "rating": "mixed",
+      "arxiv_id": "2612.12836",
+      "short_authors": "Nikolai in der Wiesche, Adeel Akram, on behalf of the PANDA collaboration",
+      "assessment_label": "mixed"
+    }
+  ]
+}
