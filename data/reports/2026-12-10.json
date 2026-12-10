@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-10",
+  "path": "reports/2026-12-10.html",
+  "summary": "Ultraperipheral dilepton radiative corrections; charm–bulk radial-flow correlations; spin-3/2 decay observables; symmetry-aware straw tracking; and charge-sensitive jet classification.",
+  "keywords": [
+    "dilepton recoil",
+    "charm radial flow",
+    "spin alignment",
+    "straw tracking",
+    "jet charge"
+  ],
+  "arxiv_ids": [
+    "2612.15293",
+    "2612.14357",
+    "2612.14565",
+    "2612.14440",
+    "2612.13825"
+  ],
+  "total_paper_count": 5,
+  "represented_categories": [
+    "Theory",
+    "Phenomenology",
+    "AI/ML in physics"
+  ],
+  "strongest_paper": "2612.15293",
+  "strongest_paper_summary": "Quantitative recoil and Coulomb corrections are compared with heavy-ion dilepton data.",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.15293",
+      "title": "Soft-photon recoil and Coulomb corrections in lepton-pair production in ultraperipheral heavy-ion collisions",
+      "authors": "Xinbai Li, Zebo Tang, Xin Wu, Wangmei Zha",
+      "category": "Phenomenology",
+      "tags": [
+        "ultraperipheral collisions",
+        "dileptons",
+        "photon recoil",
+        "Coulomb corrections"
+      ],
+      "abstract": "The authors model final-state soft-photon recoil and screened higher-order Coulomb corrections in ultraperipheral lepton-pair production, applying experimental selections after radiation and comparing with LHC and RHIC measurements.",
+      "summary": "For the ATLAS 0n0n acoplanarity tail, Coulomb corrections suppress the cross section by 11–19%; the recoil calculation agrees better with data than the paper's Sudakov baseline. RHIC electron-pair recoil changes the predicted sign of A2.",
+      "assessment": "A relevant quantitative baseline with experimental comparisons, but the result does not invalidate all Sudakov methods: the criticism concerns the specific implementation compared. Soft-photon and screening approximations and preliminary STAR comparisons limit the inference.",
+      "rating": "strong",
+      "arxiv_id": "2612.15293",
+      "short_authors": "Xinbai Li, Zebo Tang, Xin Wu, Wangmei Zha",
+      "assessment_label": "strong"
+    },
+    {
+      "id": "2612.14357",
+      "title": "Heavy-flavor hadrons in fluctuating radial flow",
+      "authors": "Lipei Du, Jiaxing Zhao, Shuzhe Shi",
+      "category": "Phenomenology",
+      "tags": [
+        "charm transport",
+        "radial flow fluctuations",
+        "momentum correlations"
+      ],
+      "abstract": "An event-by-event charm transport calculation proposes correlating charm-hadron momentum with charged-particle mean transverse momentum to study the response of heavy flavor to fluctuating radial flow.",
+      "summary": "Using a common charged-particle reference avoids requiring two reconstructed charm hadrons per event. The calculation predicts a momentum-dependent charm response and a sign change in the charm–bulk correlation.",
+      "assessment": "An experimentally motivated observable addresses a real statistics problem, but its connection to transport coefficients and the predicted crossing are model dependent. Reconstruction backgrounds, nonflow and achievable uncertainties require experimental study.",
+      "rating": "mixed",
+      "arxiv_id": "2612.14357",
+      "short_authors": "Lipei Du, Jiaxing Zhao, Shuzhe Shi",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.14565",
+      "title": "Spin polarization and tensor alignment of spin-3/2 baryons in relativistic heavy-ion collisions",
+      "authors": "Durgesh Bhatt, Anowar Shaikh, Sadhana Dash",
+      "category": "Theory",
+      "tags": [
+        "spin alignment",
+        "spin-3/2 baryons",
+        "event-plane resolution",
+        "Lambda(1520)"
+      ],
+      "abstract": "The paper derives angular distributions and event-plane effects for spin-3/2 baryons, numerically tests an illustrative Lambda(1520) decay and develops a phenomenological alignment model.",
+      "summary": "The full decay angular distribution can access five quadrupole components without observing the daughter spin, whereas vector and octupole sensitivity needs additional information or helicity asymmetry. The event-plane correction is tested for axially symmetric states.",
+      "assessment": "The observable-level derivation and explicit correction assumptions make this a useful analysis reference. The scalar correction is conditional on symmetry assumptions; the illustrative phenomenology is not an experimental determination.",
+      "rating": "mixed",
+      "arxiv_id": "2612.14565",
+      "short_authors": "Durgesh Bhatt, Anowar Shaikh, Sadhana Dash",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.14440",
+      "title": "Symmetry structure and geometry-agnostic supervised reconstruction of straw-tracker hit positions",
+      "authors": "M. Faraz Samavat, Dalton G. Myers, Cole E. Kampa, Kenneth J. Heller",
+      "category": "AI/ML in physics",
+      "tags": [
+        "straw tracker",
+        "symmetry",
+        "hit reconstruction",
+        "Mu2e"
+      ],
+      "abstract": "A supervised reconstruction uses timing features invariant to unknown event start time and event-level information to address the intrinsic left-right ambiguity of straw readout. The method is tested on simulated Mu2e conversion-electron tracks.",
+      "summary": "Removing the start-time redundancy narrows the drift-direction core by 9.7 ± 3.5% and halves hits with errors above 50 mm. The architecture uses channel identifiers but no explicit geometry.",
+      "assessment": "The symmetry argument and repeated-training comparison are substantive; however, the measured gain is against its own representation ablation, not proof of superiority to a full conventional tracking chain. Simulation-only Mu2e results do not demonstrate transfer to high-occupancy heavy-ion detectors.",
+      "rating": "mixed",
+      "arxiv_id": "2612.14440",
+      "short_authors": "M. Faraz Samavat, Dalton G. Myers, Cole E. Kampa, Kenneth J. Heller",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.13825",
+      "title": "Jet Charge Classifiers",
+      "authors": "Katherine Fraser, Rabia Husain, Noah McNeal, Rashmish K. Mishra",
+      "category": "AI/ML in physics",
+      "tags": [
+        "jet charge",
+        "Lorentz equivariance",
+        "transformers",
+        "flavor classification"
+      ],
+      "abstract": "The study compares Lorentz-equivariant networks and transformers with earlier approaches to distinguish closely related jet samples, including up- versus down-quark jets and W-boson charge, before and after fast detector simulation.",
+      "summary": "Both architecture classes improve classification and robustness to input parametrization, with comparable performance to one another; the gains require per-particle charge-correlated information.",
+      "assessment": "Comparisons across architectures and detector-level simulation are valuable for HEP jet tagging. Heavy-ion use is an inference, not a demonstrated result: underlying-event contamination, tracking and charge response, and generator dependence need dedicated validation.",
+      "rating": "mixed",
+      "arxiv_id": "2612.13825",
+      "short_authors": "Katherine Fraser, Rabia Husain, Noah McNeal, Rashmish K. Mishra",
+      "assessment_label": "mixed"
+    }
+  ]
+}
