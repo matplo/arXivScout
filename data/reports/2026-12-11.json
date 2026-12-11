@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "path": "reports/2026-12-11.html",
+  "summary": "Data-driven detector-background modeling and neural variational wavefunctions feature conditional flows, cross-validation, continuum extrapolation and critical scaling. No direct heavy-ion paper met the selection threshold in the verified submission window.",
+  "keywords": [
+    "detector backgrounds",
+    "conditional normalizing flows",
+    "neural quantum states",
+    "continuum criticality"
+  ],
+  "arxiv_ids": [
+    "2612.17304",
+    "2612.17273"
+  ],
+  "total_paper_count": 2,
+  "represented_categories": [
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.17304: data-driven detector backgrounds validated on experimental data",
+  "caution_count": 0,
+  "papers": [
+    {
+      "title": "Data-driven Ionization-only Background Modeling and Mitigation in XENONnT",
+      "short_authors": "E. Aprile, J. Aalbers, K. Abe, M. Abu Rmilah, et al.",
+      "total_author_count": 180,
+      "arxiv_id": "2612.17304",
+      "category": "AI/ML use in physics",
+      "tags": [
+        "conditional normalizing flows",
+        "TPC backgrounds",
+        "data-driven validation"
+      ],
+      "assessment": "strong",
+      "abstract": "The collaboration models and mitigates ionization-only instrumental backgrounds using conditional normalizing flows, neural networks, and boosted decision trees, and applies the framework to the XENONnT light-dark-matter search.",
+      "summary": "The framework models delayed electrons, accidental pile-up and electrode or wall backgrounds using waveform, sensor-pattern and timing information. The authors report more than an order-of-magnitude improvement in light-mediator electron-scattering limits against an analysis without the ML selections and background models.",
+      "critical": "Strong practical evidence: odd/even-run cross-validation, injection into the real data stream, calibration checks, and nuisance-parameter propagation. The improvement is for the combined analysis, not an isolated measurement of a single network; liquid-xenon-specific assumptions must be retested for another detector.",
+      "transfer": "The validation pattern can transfer to TPC background estimation and rare-signal analyses in nuclear and high-energy physics; numerical performance does not transfer automatically."
+    },
+    {
+      "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
+      "short_authors": "Paulo F. Bedaque, Hersh Kumar, Suryansh Rajawat, Gregory W. Ridgway",
+      "total_author_count": 4,
+      "arxiv_id": "2612.17273",
+      "category": "AI/ML use in physics",
+      "tags": [
+        "neural quantum states",
+        "continuum limit",
+        "critical scaling"
+      ],
+      "assessment": "strong, model-level",
+      "abstract": "Variational Monte Carlo with coarse-grained neural quantum states is used for real scalar phi-four theory in 1+1 dimensions. The authors calculate continuum observables, the critical point, and critical exponents.",
+      "summary": "The coarse-grained wavefunction ansatz addresses ultraviolet contributions that can overwhelm optimization of long-wavelength physics. Critical exponents and central charge are reported consistent with the 2D Ising universality class.",
+      "critical": "A meaningful continuum and universality benchmark with comparison to established results, but it remains a low-dimensional scalar theory. Finite-density QCD, gauge constraints and real-time dynamics are not demonstrated.",
+      "transfer": "The coarse-graining strategy is a candidate for neural variational studies of lattice field theory and nuclear-matter models; direct applicability requires new benchmarks."
+    }
+  ]
+}
