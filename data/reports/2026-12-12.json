@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "path": "reports/2026-12-12.html",
+  "summary": "No new regular arXiv announcement fell within the strict 24-hour window. Context from Friday's announcement: correlated oxygen-16 sampling by flow matching and high-pT Drell-Yan nuclear modification; both preprints were submitted on December 10.",
+  "keywords": [
+    "oxygen-16 nucleon correlations",
+    "flow matching",
+    "Drell-Yan",
+    "proton-nucleus scattering"
+  ],
+  "arxiv_ids": [
+    "2612.16201",
+    "2612.16020"
+  ],
+  "total_paper_count": 2,
+  "represented_categories": [
+    "Heavy-ion AI/ML use",
+    "Phenomenology"
+  ],
+  "strongest_paper": "2612.16201: generative sampling of correlated oxygen configurations",
+  "caution_count": 0,
+  "papers": [
+    {
+      "title": "Sampling correlated nucleons in 16O with flow matching generative model",
+      "short_authors": "Jia-Nan Lu, Yu-Jing Huang, Long-Gang Pang, Kai Zhou",
+      "total_author_count": 4,
+      "arxiv_id": "2612.16201",
+      "category": "Heavy-ion AI/ML use",
+      "abstract": "The authors compare generative models for sampling correlated oxygen-16 nucleon configurations, using a Monte Carlo sampler built to reproduce two- and three-body structures from variational Monte Carlo configurations. Transformer-based flow matching reproduces correlation diagnostics more effectively than the compared alternatives and is reported to sample positions about 32 times faster.",
+      "tags": [
+        "oxygen-16",
+        "flow matching",
+        "nucleon correlations"
+      ],
+      "assessment": "mixed",
+      "summary": "Flow matching offers a direct route to faster correlated initial configurations for nuclear collision simulations. The comparison tests one-, two-, and three-body distributions across several model families.",
+      "critical": "Promising and directly relevant, but training targets are reconstructed from VMC correlations, not an exact demonstration of the full many-body distribution. The reported speedup is benchmark-specific; downstream eccentricities and flow observables need independent validation."
+    },
+    {
+      "title": "Drell-Yan production at high transverse momentum in p-A at Next-to-Leading Twist",
+      "short_authors": "Ritoban Datta, Robert Dolan, Eric Kolbusz, Ismail Soudi, Chathuranga Sirimanna, Abhijit Majumder, Syed Afrid Jahan, Syed Faraz Mohd Mehdi, J. Akash Raj",
+      "total_author_count": 9,
+      "arxiv_id": "2612.16020",
+      "category": "Phenomenology",
+      "abstract": "The paper computes high-transverse-momentum Drell-Yan production in proton-nucleus collisions including nuclear-enhanced next-to-leading-twist rescattering, and combines high- and low-transverse-momentum treatments to calculate the nuclear modification ratio.",
+      "tags": [
+        "Drell-Yan",
+        "p-A",
+        "multiple scattering",
+        "nuclear modification"
+      ],
+      "assessment": "promising",
+      "summary": "The calculation addresses a hard dilepton regime and includes diagrams the authors identify as neglected in earlier work. A nonmonotonic nuclear modification ratio emerges in their combined treatment.",
+      "critical": "A substantial calculation with a clear cold-nuclear-matter application; the predicted structure is model- and matching-dependent, not an established measurement. The quantitative robustness of the matching and nuclear matrix elements requires further scrutiny."
+    }
+  ]
+}
