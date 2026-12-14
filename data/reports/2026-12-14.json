@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "path": "reports/2026-12-14.html",
+  "summary": "Thermal dilepton rates, real-time color screening, and validation of jet generative models; quarkonium suppression estimates retain substantial model dependence. Papers were announced in the December 14 listing but submitted December 10–11, outside a strict 24-hour submission window.",
+  "keywords": [
+    "thermal dileptons",
+    "color screening",
+    "jet generator memorization",
+    "quarkonium suppression"
+  ],
+  "arxiv_ids": [
+    "2612.18016",
+    "2612.17857",
+    "2612.17524",
+    "2612.18325"
+  ],
+  "total_paper_count": 3,
+  "represented_categories": [
+    "Theory",
+    "AI/ML use in physics",
+    "Phenomenology"
+  ],
+  "strongest_paper": "2612.18016: independent NLO thermal dilepton rate cross-check",
+  "caution_count": 1,
+  "papers": [
+    {
+      "title": "Thermal dilepton production rate at next-to-leading order in the quark-gluon plasma",
+      "authors": [
+        "Shouxing Zhao",
+        "Min He"
+      ],
+      "arxiv_id": "2612.18016",
+      "category": "Theory",
+      "tags": [
+        "thermal dileptons",
+        "NLO",
+        "infrared cancellation"
+      ],
+      "assessment": "strong",
+      "abstract": "A kinetic-scattering calculation of the equilibrium thermal dilepton rate at next-to-leading order incorporates real and virtual contributions, demonstrates cancellation of infrared divergences, and compares the numerical rate with earlier imaginary-time calculations.",
+      "summary": "The authors calculate the finite-momentum equilibrium rate through order alpha_s using a microscopic scattering formulation. The agreement with an independent thermal-field-theory calculation and explicit cancellation of infrared divergences make this a useful cross-check for electromagnetic probes. Fixed-order perturbation theory breaks down near the light cone at very low invariant mass; LPM resummation is not included."
+    },
+    {
+      "title": "Dynamics of Color Screening in Strongly Coupled Plasmas",
+      "authors": [
+        "Evan Craft",
+        "Bruno Scheihing-Hitschfeld"
+      ],
+      "arxiv_id": "2612.17857",
+      "category": "Theory",
+      "tags": [
+        "color screening",
+        "quarkonium",
+        "holography"
+      ],
+      "assessment": "mixed",
+      "abstract": "The authors study real-time singlet heavy-quark pair amplitudes in a strongly coupled gauge theory with a holographic dual, addressing the imaginary potential and a transition between bound and open heavy-quark regimes.",
+      "summary": "A real-time holographic calculation addresses how heavy-quark pair amplitudes move between bound-state and open-heavy-quark regimes. The conceptual connection to quarkonium evolution is valuable, but the calculation concerns a holographic gauge theory rather than QCD, so quantitative heavy-ion predictions do not follow directly."
+    },
+    {
+      "title": "Detecting memorization in jet generative models with neural scaling laws",
+      "authors": [
+        "Gregor Kasieczka",
+        "Ian Pang",
+        "Agni Purani",
+        "David Shih"
+      ],
+      "arxiv_id": "2612.17524",
+      "category": "AI/ML use in physics",
+      "tags": [
+        "jet simulation",
+        "memorization",
+        "neural scaling"
+      ],
+      "assessment": "strong",
+      "abstract": "A classifier scaling-law kink test probes memorization in jet generators. The authors find evidence of memorization for autoregressive GPT-based models but not for the tested conditional flow-matching model.",
+      "summary": "The authors vary the amount of generated top and QCD jet training data and test for a break in classifier-loss scaling. A kink appears for the studied autoregressive generator, while the tested flow-matching generator shows none; architecture and classifier-size checks support the interpretation. This is a practical validation idea for synthetic heavy-ion events or jets, but a negative test does not establish absence of memorization or ensure detector-level fidelity."
+    }
+  ],
+  "cautions": [
+    {
+      "title": "Thermal NRQCD Corrections to the Heavy-Quark Potential and Their Implications for Quarkonium in Quark-gluon-plasma",
+      "authors": [
+        "Sandeepan Sahoo",
+        "Diwakar Gaur",
+        "Vinod Chandra"
+      ],
+      "arxiv_id": "2612.18325",
+      "category": "Phenomenology",
+      "tags": [
+        "quarkonium",
+        "NRQCD",
+        "suppression"
+      ],
+      "assessment": "caution",
+      "abstract": "A phenomenological KMS potential is extended with finite-mass corrections through order 1/m_Q squared to study quarkonium properties and nuclear modification factors in an expanding fireball.",
+      "summary": "The authors report a 5–13% relative increase in 1 minus R_AA for Upsilon(1S), with better agreement with CMS in part of the centrality range. This is a model-dependent sensitivity study, not an extraction: regeneration, cold nuclear matter and gluodissociation are omitted, the bottomonium effect depends on the chosen width prescription, and the imaginary corrections are not a complete finite-temperature matching calculation."
+    }
+  ]
+}
