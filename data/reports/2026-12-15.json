@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-15",
+  "path": "reports/2026-12-15.html",
+  "summary": "FPGA anomaly triggers, NLO small-x shower matching, hyperon polarization and dissipative hydrodynamic benchmarks. The December 15 arXiv announcement includes papers submitted on December 12, outside a strict 24-hour submission window.",
+  "keywords": [
+    "FPGA anomaly triggers",
+    "small-x NLO matching",
+    "hyperon vorticity",
+    "hydrodynamic benchmarks"
+  ],
+  "arxiv_ids": [
+    "2612.22273",
+    "2612.19884",
+    "2612.22074",
+    "2612.19540"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Theory",
+    "Phenomenology",
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.22273: deployed real-time anomaly triggers tested with collision data",
+  "caution_count": 0,
+  "papers": [
+    {
+      "title": "Nanosecond unsupervised anomaly detection for real-time data selection in the CMS experiment at the CERN LHC",
+      "authors": [
+        "CMS Collaboration"
+      ],
+      "arxiv_id": "2612.22273",
+      "category": "AI/ML use in physics",
+      "tags": [
+        "FPGA triggers",
+        "anomaly detection",
+        "collision data"
+      ],
+      "assessment": "strong",
+      "abstract": "Two unsupervised anomaly detection algorithms, AXOL1TL and CICADA, select unusual collisions in the CMS first-level trigger. They ran on 2024 collision data at 40 MHz with inference latency below 100 ns, selecting over four billion events for storage.",
+      "summary": "The strongest operational result: hardware-aware models were deployed in a real detector and evaluated on collision data and simulated benchmark signals. Their design is relevant to bandwidth-limited heavy-ion triggers, but the proton-proton training, inputs, rates and sensitivity do not establish performance in high-occupancy nuclear collisions."
+    },
+    {
+      "title": "Matching next-to-leading-order Color Glass Condensate to parton showers in forward pA collisions",
+      "authors": [
+        "Si-Wei Dai",
+        "Haowu Duan",
+        "Qi Wang",
+        "Shu-Yi Wei",
+        "Cong Yi",
+        "Wenbin Zhao"
+      ],
+      "arxiv_id": "2612.19884",
+      "category": "Phenomenology",
+      "tags": [
+        "small-x",
+        "NLO matching",
+        "forward dihadron"
+      ],
+      "assessment": "strong",
+      "abstract": "A first step toward an NLO forward proton-nucleus event generator matches projectile-quark channel Color Glass Condensate calculations to Pythia showers. The authors report positive single-inclusive spectra over the studied range and suppressed away-side dihadron correlations for lead relative to proton targets.",
+      "summary": "Local subtraction and fixed-order matching make this a technically substantive framework for forward saturation observables and experimental simulations. It covers the projectile-quark channel rather than a complete NLO generator; dihadron correlations are leading order plus shower corrections, and numerical agreement with another calculation is not a data validation."
+    },
+    {
+      "title": "Probing vorticity evolution in heavy-ion collisions with multi-strange hyperons",
+      "authors": [
+        "Dai-Neng Liu",
+        "Jan Steinheimer",
+        "Kai-Jia Sun",
+        "Jin-Hui Chen",
+        "Yu-Gang Ma",
+        "Marcus Bleicher"
+      ],
+      "arxiv_id": "2612.22074",
+      "category": "Phenomenology",
+      "tags": [
+        "hyperon polarization",
+        "vorticity",
+        "UrQMD"
+      ],
+      "assessment": "mixed",
+      "abstract": "UrQMD simulations of Au+Au collisions at 7.7 GeV predict a freeze-out hierarchy for Lambda, Xi and Omega hyperons. Earlier Omega decoupling produces greater predicted polarization and may offer access to earlier vorticity.",
+      "summary": "The proposed comparison of hyperon species gives an experimentally interpretable time-ordering test. It is a model-dependent prediction at one beam energy, not a measurement of time-resolved vorticity; decoupling dynamics, polarization mechanisms, feed-down and experimental precision require independent scrutiny."
+    },
+    {
+      "title": "Analytical and Semi-Analytical Benchmark Solutions for Second-Order Dissipative Hydrodynamics in Bjorken and Gubser Flows",
+      "authors": [
+        "José C. Jiménez",
+        "Junior Ururi"
+      ],
+      "arxiv_id": "2612.19540",
+      "category": "Theory",
+      "tags": [
+        "hydrodynamic benchmarks",
+        "Bjorken flow",
+        "Gubser flow"
+      ],
+      "assessment": "strong",
+      "abstract": "Analytical and semi-analytical solutions provide benchmark tests for selected second-order dissipative hydrodynamics equations with a conserved density under Bjorken and Gubser symmetries. A parameter scan and comparisons to coupled numerical solutions quantify approximation errors.",
+      "summary": "The specified initial conditions and error studies provide practical code-verification targets. These are symmetry-restricted solutions for a selected truncation and equation of state; the diffusion component is an auxiliary test, not a realistic baryon-transport prediction."
+    }
+  ]
+}
