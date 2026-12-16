@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-16",
+  "path": "reports/2026-12-16.html",
+  "summary": "Coherent J/ψ photoproduction in hadronic Au+Au collisions; finite-density QCD flavor diffusion; high-occupancy ML tracking and common benchmarking. The STAR paper is from the current daily announcement but falls outside the strict 24-hour submission window.",
+  "keywords": [
+    "coherent J/ψ photoproduction",
+    "finite-density flavor diffusion",
+    "high-occupancy tracking",
+    "tracking benchmarks"
+  ],
+  "arxiv_ids": [
+    "2612.24116",
+    "2612.24766",
+    "2612.25133"
+  ],
+  "total_paper_count": 3,
+  "represented_categories": [
+    "Experiment",
+    "Theory",
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.24116: independent dimuon measurement of very-low-pT J/ψ excess",
+  "caution_count": 0,
+  "papers": [
+    {
+      "title": "J/ψ production at very low transverse momentum in Au+Au collisions at √sNN = 200 GeV through the dimuon channel at STAR",
+      "authors": [
+        "STAR Collaboration: B. E. Aboona",
+        "J. Adam",
+        "G. Agakishiev",
+        "I. Aggarwal"
+      ],
+      "author_count": 397,
+      "arxiv_id": "2612.24116",
+      "category": "Experiment",
+      "tags": [
+        "coherent J/ψ photoproduction",
+        "Au+Au",
+        "dimuons"
+      ],
+      "assessment": "strong",
+      "abstract": "STAR measures very-low-pT J/ψ production in Au+Au collisions through dimuons and observes an excess consistent with prior dielectron measurements. The excess shows no strong centrality dependence within uncertainties, with a slight preference for a spectator-only target scenario in model comparisons.",
+      "summary": "The independent decay channel strengthens the empirical case for coherent photonuclear production in collisions with hadronic overlap. Both tested target scenarios are compatible with the dimuon data; the hadronic contribution is obtained by extrapolation, and representative low-pT systematic uncertainty is 21.6%. Submitted 15 December 09:49 UTC, about 32 hours before the run, but included in the 16 December announcement."
+    },
+    {
+      "title": "Leading-order flavor diffusion for hot and dense QCD",
+      "authors": [
+        "Isabella Danhoni",
+        "Guy D. Moore"
+      ],
+      "author_count": 2,
+      "arxiv_id": "2612.24766",
+      "category": "Theory",
+      "tags": [
+        "QCD transport",
+        "flavor diffusion",
+        "finite chemical potential"
+      ],
+      "assessment": "strong",
+      "abstract": "A leading-order weak-coupling calculation extends QCD quark-flavor diffusion to finite chemical potential, examining the diffusion matrix and its density dependence.",
+      "summary": "The calculation supplies a controlled perturbative reference for coupled conserved-charge transport at finite density, relevant to beam-energy-scan hydrodynamics. The results are leading-order weak-coupling estimates, not validated quantitative coefficients for strongly coupled collision matter; finite-density choices and screening assumptions matter."
+    },
+    {
+      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "authors": [
+        "Benjamin Huth",
+        "Daniel Murnane"
+      ],
+      "author_count": 2,
+      "arxiv_id": "2612.25133",
+      "category": "AI/ML use in physics",
+      "tags": [
+        "tracking",
+        "MaskFormer",
+        "high occupancy",
+        "common benchmark"
+      ],
+      "assessment": "strong",
+      "abstract": "Using a common simulated high-pileup evaluation, graph and transformer trackers are compared with published combinatorial Kalman filter tracks. At 90% track-particle overlap, the best MaskFormer obtains 93.31% efficiency, the GNN 92.73%, and the CKF 82.92%; the CKF remains strongest at high transverse momentum.",
+      "summary": "Shared definitions, multiple architectures, and released code and trained models make this a useful HEP reconstruction benchmark. Its dense-hit methodology could inform heavy-ion tracking, but pp pileup is not a heavy-ion detector sample. The CKF is a particular published baseline, and component-based timing is not measured end-to-end throughput."
+    }
+  ]
+}
