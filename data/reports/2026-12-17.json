@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-17",
+  "path": "reports/2026-12-17.html",
+  "summary": "Pion femtoscopy and critical-point sensitivity; finite-boundary effects in jet broadening; baryon correlations in a putative moat regime; correlated surrogate uncertainties. Papers are from the 17 December arXiv announcement, not necessarily submitted in the preceding 24 hours.",
+  "keywords": [
+    "pion femtoscopy",
+    "finite-boundary jet broadening",
+    "baryon correlations",
+    "correlated surrogate uncertainty"
+  ],
+  "arxiv_ids": [
+    "2612.25598",
+    "2612.25306",
+    "2612.26481",
+    "2612.25304",
+    "2612.26005"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Theory",
+    "Phenomenology",
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.25598: controlled equation-of-state comparison for pion femtoscopy",
+  "caution_count": 1,
+  "papers": [
+    {
+      "arxiv_id": "2612.25598",
+      "title": "Pion Femtoscopy in Hybrid Simulations for the Beam Energy Scan and the QCD Critical Point",
+      "authors": [
+        "Vinícius S. Franção",
+        "Kevin P. Pala",
+        "André V. Giannini",
+        "Frédérique Grassi"
+      ],
+      "category": "Phenomenology",
+      "tags": [
+        "pion femtoscopy",
+        "critical point",
+        "beam energy scan"
+      ],
+      "assessment": "strong",
+      "abstract": "Event-by-event Au+Au simulations compare a crossover equation of state with three critical-point equations of state and confront femtoscopic radii with STAR beam-energy-scan data.",
+      "summary": "The authors find a weak nonmonotonic radius combination even with a crossover, and no appreciable separation among their four equations of state. Their trajectories largely miss the critical region, so the result cautions against a unique critical-point interpretation, not against a critical point itself."
+    },
+    {
+      "arxiv_id": "2612.25306",
+      "title": "Transverse momentum broadening in QCD matter with finite boundaries",
+      "authors": [
+        "Erik Carrió",
+        "Xoán Mayo López",
+        "Daniel Pablos"
+      ],
+      "category": "Theory",
+      "tags": [
+        "jet quenching",
+        "finite boundaries",
+        "momentum broadening"
+      ],
+      "assessment": "strong",
+      "abstract": "A finite elliptic QCD medium is studied using a first-order geometry expansion with multiple scattering resummed and compared with a numerical solution.",
+      "summary": "The authors predict directional broadening and a nonzero third moment for oblique paths. The numerical cross-check is valuable, but a static idealized medium and absent direct data comparison limit immediate phenomenology."
+    },
+    {
+      "arxiv_id": "2612.26481",
+      "title": "Probing moat regime via baryon number correlations",
+      "authors": [
+        "Jing Wu",
+        "Sheng-nan Han",
+        "Shi Yin",
+        "Xiaofeng Luo",
+        "Wei-jie Fu"
+      ],
+      "category": "Phenomenology",
+      "tags": [
+        "baryon correlations",
+        "moat regime",
+        "femtoscopy"
+      ],
+      "assessment": "mixed",
+      "abstract": "Momentum-dependent baryon correlations are proposed as probes of finite-momentum structure in dense QCD; the paper discusses their relation to femtoscopic correlations.",
+      "summary": "A slower falloff in momentum is proposed as a potential signature. The connection to an experimental observable is promising but remains model-dependent; effects from finite lifetime, freeze-out, acceptance and competing correlations require quantitative study."
+    },
+    {
+      "arxiv_id": "2612.25304",
+      "title": "Calibrated Observables from Correlated Amplitude Surrogates",
+      "authors": [
+        "Nina Elmer",
+        "Ramon Winterhalder"
+      ],
+      "category": "AI/ML use in physics",
+      "tags": [
+        "amplitude surrogates",
+        "correlated uncertainty",
+        "coverage"
+      ],
+      "assessment": "strong",
+      "abstract": "Correlated residual models and replicas propagate approximation error of a neural scattering-amplitude surrogate to derived observables.",
+      "summary": "For loop-induced gg to diphoton plus gluon, the authors report a 50-fold median relative error reduction against a specified heteroscedastic-loss baseline and nominal 68% coverage for tested bins and sums of up to 1000 events. The approach can inform HEP event-generation and heavy-ion emulator uncertainties, but transfer is unproven and the demonstration assumes exact training amplitudes."
+    }
+  ],
+  "cautions": [
+    {
+      "arxiv_id": "2612.26005",
+      "title": "Comment on Parton-Hadron-Quantum-Molecular Dynamics (PHQMD)",
+      "authors": [
+        "V. A. Kizka"
+      ],
+      "category": "Caution",
+      "tags": [
+        "PHQMD",
+        "goodness of fit",
+        "experimental uncertainties"
+      ],
+      "assessment": "caution",
+      "abstract": "A comment applies chi-squared tests to published PHQMD comparisons and questions qualitative claims of good agreement.",
+      "summary": "The comment reports p below 0.001 for most pooled comparisons but considers the models qualitatively useful. This is a claim by the commenter, not a settled refutation; goodness-of-fit conclusions depend on uncertainty correlations, model and data choices, and test construction."
+    }
+  ]
+}
