@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-18",
+  "path": "reports/2026-12-18.html",
+  "summary": "Kaon femtoscopy and charged-to-neutral yields; resistive electromagnetic fields and early-time parton splitting; label-efficient graph learning for detector classification. Selection reflects the December 18 announcement, not a strict 24-hour submission window.",
+  "keywords": [
+    "kaon femtoscopy",
+    "kaon charge ratio",
+    "resistive electromagnetic fields",
+    "Glasma splitting",
+    "self-supervised graph learning"
+  ],
+  "arxiv_ids": [
+    "2612.27308",
+    "2612.28339",
+    "2612.28546",
+    "2612.27436",
+    "2612.28185"
+  ],
+  "total_paper_count": 5,
+  "represented_categories": [
+    "Experiment",
+    "Theory",
+    "Phenomenology",
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.27308: energy-dependent kaon femtoscopy with systematic uncertainties",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.27308",
+      "title": "Kaon Femtoscopy at High Baryon Density",
+      "authors": [
+        "STAR Collaboration"
+      ],
+      "category": "Experiment",
+      "tags": [
+        "kaon femtoscopy",
+        "high baryon density",
+        "Au+Au"
+      ],
+      "assessment": "strong",
+      "abstract": "STAR measures energy-dependent charged- and neutral-kaon correlation functions in Au+Au collisions at 3.0–4.5 GeV and compares source radii and correlation strengths with pion measurements.",
+      "summary": "The charged and neutral kaon results agree within uncertainties. Kaon–pion transverse-mass scaling differences diminish when the lowest pion point is excluded, so incomplete thermalization remains only a possible interpretation.",
+      "critical": "The multienergy data, systematic variations and transport comparison make this the strongest experimental result; neutral-kaon radius systematics reach 21.4%, and charged-kaon 4.5 GeV data are excluded due to acceptance.",
+      "arxiv_id": "2612.27308"
+    },
+    {
+      "id": "2612.28339",
+      "title": "Measurement of charged and neutral kaons in Ar+Sc collisions at the NA61/SHINE experiment",
+      "authors": [
+        "Angelika Tefelska for the NA61/SHINE Collaboration"
+      ],
+      "category": "Experiment",
+      "tags": [
+        "kaon charge ratio",
+        "Ar+Sc",
+        "isospin"
+      ],
+      "assessment": "mixed",
+      "abstract": "Preliminary neutral-kaon production at 150A GeV/c is compared to charged-kaon data in central Ar+Sc collisions.",
+      "summary": "At midrapidity the charged-to-neutral ratio is 1.209 ± 0.065 total, extending the reported excess to a higher SPS beam energy.",
+      "critical": "Relevant experimental follow-up, but a preliminary conference proceeding; a midrapidity ratio alone does not establish an isospin-symmetry violation or a mechanism.",
+      "arxiv_id": "2612.28339"
+    },
+    {
+      "id": "2612.28546",
+      "title": "Exact resistive electromagnetic fields on a Bjorken background: general solution, late-time attractor, and field-driven longitudinal acceleration in quark-gluon plasma",
+      "authors": [
+        "M. Haddadi Moghaddam"
+      ],
+      "category": "Theory",
+      "tags": [
+        "electromagnetic fields",
+        "Bjorken expansion",
+        "conductivity"
+      ],
+      "assessment": "mixed",
+      "abstract": "An analytic solution of resistive Maxwell equations on a Bjorken background is combined with a linearized fluid response and model estimates of polarization and flow observables.",
+      "summary": "The late-time attractor is reached on a quoted timescale of roughly 43 fm, beyond the plasma lifetime; realistic initial-field examples yield very small acceleration.",
+      "critical": "Useful analytic benchmark and an important timescale caveat; fixed background, simplified conductivity and initial conditions limit interpretation as a realistic full collision prediction.",
+      "arxiv_id": "2612.28546"
+    },
+    {
+      "id": "2612.27436",
+      "title": "Modification of virtual quark splitting in the Glasma",
+      "authors": [
+        "Tuomas Lappi",
+        "Ismail Soudi"
+      ],
+      "category": "Phenomenology",
+      "tags": [
+        "Glasma",
+        "parton splitting",
+        "small-x"
+      ],
+      "assessment": "mixed",
+      "abstract": "A small-x amplitude-level framework separates vacuum and short-lived dense-field modifications of virtual-quark radiation, using a Gaussian wave packet to localize the hard vertex.",
+      "summary": "The construction addresses the interplay between vacuum showering and early-stage medium effects, with potential applications to heavy-ion and proton–nucleus collisions.",
+      "critical": "The clear theoretical question and controlled construction are valuable, but this is a framework study, not a validated quantitative description of jet-quenching data.",
+      "arxiv_id": "2612.27436"
+    },
+    {
+      "id": "2612.28185",
+      "title": "Semi-Supervised Learning for Photon-Proton Discrimination at LHAASO-KM2A",
+      "authors": [
+        "Chao Yang",
+        "Yongfeng Zhu",
+        "Manlin Chang",
+        "Hongkui Lv",
+        "Xiaopeng Zhang",
+        "Yunxiang Bai",
+        "Songzhan Chen",
+        "Manqi Ruan"
+      ],
+      "category": "AI/ML use in physics",
+      "tags": [
+        "graph neural networks",
+        "self-supervised learning",
+        "detector classification"
+      ],
+      "assessment": "mixed",
+      "abstract": "A dual-stream graph network using detector hit information is pretrained contrastively on simulated air showers before supervised photon–proton discrimination.",
+      "summary": "The authors report roughly an order-of-magnitude label saving in a low-label regime against the same architecture trained from scratch, with an AUC of 0.984 at full training scale.",
+      "critical": "The matched-architecture label-scaling comparison is a strength; unlabeled samples and evaluation are simulated, and the pretraining benefit vanishes at high label counts. HEP detector-hit transfer is plausible, not demonstrated.",
+      "arxiv_id": "2612.28185"
+    }
+  ]
+}
