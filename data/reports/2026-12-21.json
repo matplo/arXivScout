@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-21",
+  "path": "reports/2026-12-21.html",
+  "summary": "Latest Monday announcements emphasize generator dependence in heavy-ion event characterization, elastic jet energy loss and medium recoil, ALICE muon-detector performance, and generative acceleration of detector-background simulation. All selected submissions predate the requested 24-hour window.",
+  "keywords": [
+    "generator dependence",
+    "jet quenching",
+    "muon identification",
+    "generative detector simulation"
+  ],
+  "arxiv_ids": [
+    "2612.29726",
+    "2612.31218",
+    "2612.30740",
+    "2612.30880"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Heavy-ion AI/ML",
+    "Phenomenology",
+    "Experiment",
+    "AI/ML use cases in physics"
+  ],
+  "strongest_paper": "2612.29726: Cross-generator heavy-ion event characterization with strong baseline and selection-bias diagnostics.",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.29726",
+      "title": "Model dependence of machine-learning estimates of impact parameter and transverse spherocity in Au+Au collisions",
+      "authors": "M. U. Ashraf, G. Nigmatkulov, J. Singh",
+      "category": "Heavy-ion AI/ML",
+      "tags": [
+        "Au+Au",
+        "impact parameter",
+        "spherocity",
+        "generator transfer"
+      ],
+      "abstract": "Generator-level study of event-by-event impact parameter and spherocity regression using XGBoost and neural networks, including tests across AMPT, Angantyr and HIJING.",
+      "summary": "Forward multiplicity yields a 0.41–0.47 fm impact-parameter MAE within generator, rising to 0.50–0.67 fm across generators. Spherocity regression captures about 50–60% of variance within centrality classes.",
+      "assessment": "Strong methodological diagnostic, not experimental validation. A simple multiplicity lookup matches XGBoost within 0.3% RMS; cross-generator centrality-dependent biases reach -1.8 fm, and selecting on predicted spherocity may sculpt flow correlations.",
+      "arxiv_id": "2612.29726",
+      "short_authors": "M. U. Ashraf, G. Nigmatkulov, J. Singh",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.31218",
+      "title": "Modelling collisional energy loss of light and heavy quarks in the QGP",
+      "authors": "Josef Bobek, Iurii Karpenko",
+      "category": "Phenomenology",
+      "tags": [
+        "jet quenching",
+        "collisional energy loss",
+        "heavy flavour",
+        "recoils"
+      ],
+      "abstract": "Monte Carlo sampling of leading-order elastic processes for light and heavy partons with a space-time shower and optional medium recoils, benchmarked against jet observables.",
+      "summary": "A particular elastic-only scenario reproduces inclusive jet suppression and is compatible with reported heavy-flavour jet measurements. Recoils affect both jet suppression and the soft fragmentation pattern.",
+      "assessment": "Useful cross-observable baseline, not evidence that radiative loss is unnecessary. Regulator variations change energy loss by roughly a factor of two; the successful setup omits recoils, and a realistic medium response and induced radiation remain future work.",
+      "arxiv_id": "2612.31218",
+      "short_authors": "Josef Bobek, Iurii Karpenko",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.30740",
+      "title": "Operation and performance of the ALICE Muon IDentifier RPCs during LHC Run 3",
+      "authors": "Luca Quaglia, the ALICE collaboration",
+      "category": "Experiment",
+      "tags": [
+        "ALICE",
+        "muon identification",
+        "RPC",
+        "Run 3"
+      ],
+      "abstract": "Conference proceedings describing Run 3 muon identifier operation, detection efficiency, dark current, counting rates and accumulated charge.",
+      "summary": "The upgraded system supports continuous readout at 50 kHz Pb–Pb interactions; the paper reports plane efficiencies above 96% after 2024 tuning.",
+      "assessment": "Direct operational evidence relevant to quarkonium and heavy-flavour measurements, but a short detector-performance proceedings rather than a new physics measurement; aging trends still require monitoring.",
+      "arxiv_id": "2612.30740",
+      "short_authors": "Luca Quaglia, the ALICE collaboration",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.30880",
+      "title": "MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder",
+      "authors": "Francesco Monastra, Marco Pietrosanto, Giuseppe Angora, Stefano Cavuoti, Francesco Fenu, Simone Lotti, Matteo Perri",
+      "category": "AI/ML use cases in physics",
+      "tags": [
+        "Geant4",
+        "generative simulation",
+        "backgrounds",
+        "detector closure"
+      ],
+      "abstract": "A conditional generative model samples the joint particle distribution at a boundary surface to avoid repeatedly transporting primaries through the outer detector geometry.",
+      "summary": "Detector-level closure reaches 1.00 ± 0.01 and 1.01 ± 0.02 in two favorable benchmarks, with net speedups depending strongly on workload and training exposure.",
+      "assessment": "Credible candidate for accelerating HEP shielding and detector-background workflows, not yet demonstrated for heavy-ion experiments. NewAthena closure is 1.10 ± 0.04 and 1.07 ± 0.02 in two detector components, with substantial seed variability; preserving event correlations and rare tails needs validation.",
+      "arxiv_id": "2612.30880",
+      "short_authors": "Francesco Monastra, Marco Pietrosanto, Giuseppe Angora, Stefano Cavuoti, Francesco Fenu, Simone Lotti, Matteo Perri",
+      "assessment_label": "mixed"
+    }
+  ]
+}
