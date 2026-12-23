@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-23",
+  "path": "reports/2026-12-23.html",
+  "summary": "Event-by-event IP-Glasma initial conditions; deuteron in-medium pole and melting; modular simulation-based inference; neural variational spectroscopy. The December 23 announcement includes submissions outside a strict trailing 24-hour window.",
+  "keywords": [
+    "IP-Glasma",
+    "deuteron melting",
+    "simulation-based inference",
+    "neural spectroscopy"
+  ],
+  "arxiv_ids": [
+    "2612.37387",
+    "2612.37108",
+    "2612.37245",
+    "2612.37505"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Phenomenology",
+    "Theory",
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.37387: documented and validated IP-Glasma initial-condition software",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.37387",
+      "title": "IP-Glasma 2.0",
+      "authors": "Heikki Mäntysaari, Hendrik Roch, Björn Schenke, Chun Shen, Prithwish Tribedy, Raju Venugopalan, Wenbin Zhao",
+      "author_count": 7,
+      "category": "Phenomenology",
+      "tags": [
+        "IP-Glasma",
+        "initial conditions",
+        "classical Yang-Mills",
+        "JIMWLK"
+      ],
+      "abstract": "An open-source event-by-event initial-state simulation uses IP-Sat, optional JIMWLK evolution and classical Yang-Mills dynamics to provide energy-momentum tensors, eccentricities and gluon spectra for proton and nuclear collisions.",
+      "summary": "Documented, tested initial-condition software directly supports hydrodynamic simulations and Bayesian analyses.",
+      "assessment": "Strong practical contribution with tests and comparisons to published results. Reproducing earlier calculations validates implementation, not all model assumptions; downstream observables retain initial-condition and parameter uncertainty.",
+      "assessment_label": "strong"
+    },
+    {
+      "id": "2612.37108",
+      "title": "Melting of Deuteron and Antideuteron in Hot Hadronic Matter",
+      "authors": "Zhanduo Tang, Li-Yuan Zhang, Kai-Jia Sun, Nathan Holt, Ralf Rapp, Yu-Gang Ma",
+      "author_count": 6,
+      "category": "Theory",
+      "tags": [
+        "deuteron",
+        "in-medium T matrix",
+        "melting",
+        "light nuclei"
+      ],
+      "abstract": "A thermodynamic nucleon-nucleon T matrix is analytically continued to track deuteron poles in hot matter. At zero baryon chemical potential the authors find a broad resonance that melts around 135 MeV, with greater dissolution at high baryon density.",
+      "summary": "Connects the light-nucleus survival puzzle to a microscopic in-medium spectral calculation near chemical freeze-out.",
+      "assessment": "A technically specific, testable calculation, but a broad spectral resonance does not establish observable deuteron yields. The claimed resolution depends on the interaction, medium approximation, melting criterion and subsequent dynamical production and breakup.",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.37245",
+      "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest",
+      "authors": "Vishal Ngairangbam, Michael Spannowsky",
+      "author_count": 2,
+      "category": "AI/ML use in physics",
+      "tags": [
+        "simulation-based inference",
+        "calibration",
+        "parton shower",
+        "model updates"
+      ],
+      "abstract": "The authors factor theoretical transition probabilities and learned response across simulation stages, using control measurements to calibrate components. Simulated Higgs production illustrates updating the radiation model without retraining the response, and a gravitational-wave example probes information loss.",
+      "summary": "A possible framework for reusing detector-response calibration when heavy-ion generator or medium physics changes.",
+      "assessment": "The concrete examples and explicit attention to calibration and retained information make this promising. The HEP example is simulated and transfer to high-multiplicity collisions requires coverage, uncertainty and sufficiency tests; model changes outside learned support can invalidate reuse.",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.37505",
+      "title": "Robust estimation of energy eigenvalues from the Hamiltonian",
+      "authors": "Martí Rovira, Assumpta Parreño, Robert J. Perry",
+      "author_count": 3,
+      "category": "AI/ML use in physics",
+      "tags": [
+        "neural quantum states",
+        "variational Monte Carlo",
+        "spectral bounds",
+        "lattice field theory"
+      ],
+      "abstract": "Variational Monte Carlo with neural quantum states estimates low-lying energies directly from the Hamiltonian. Computable two-sided intervals guarantee at least one eigenvalue within a bounded interval; the method is compared with correlator spectroscopy in a solvable field-theory benchmark.",
+      "summary": "Potentially valuable for field-theory spectroscopy and ultimately nuclear or lattice-QCD calculations.",
+      "assessment": "The analytic bounds and exact benchmark provide meaningful checks, but the demonstrated system is a complex harmonic oscillator. The interval alone does not identify which eigenstate it encloses, and scalability to interacting gauge theory and QCD is not established.",
+      "assessment_label": "mixed"
+    }
+  ]
+}
