@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-24",
+  "path": "reports/2026-12-24.html",
+  "summary": "Kaon femtoscopy; Lévy source shapes; Au+Au centrality and transverse-mass dependence. One relevant conference contribution was submitted approximately 26 hours before this run, slightly outside the strict 24-hour interval. No qualifying new physics AI/ML paper was verified in the strict interval.",
+  "keywords": [
+    "kaon femtoscopy",
+    "Lévy sources",
+    "PHENIX",
+    "Au+Au",
+    "transverse mass"
+  ],
+  "arxiv_ids": [
+    "2612.39423"
+  ],
+  "total_paper_count": 1,
+  "represented_categories": [
+    "Experiment"
+  ],
+  "strongest_paper": "2612.39423: PHENIX two-kaon Lévy femtoscopy with limited species-comparison precision",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.39423",
+      "title": "Two-kaon femtoscopy in Au+Au collisions at √sNN=200 GeV with PHENIX",
+      "authors": "Sándor Lökös for the PHENIX Collaboration",
+      "author_count": 1,
+      "category": "Experiment",
+      "tags": [
+        "kaon femtoscopy",
+        "Lévy sources",
+        "PHENIX",
+        "Au+Au",
+        "transverse mass"
+      ],
+      "abstract": "Like-sign kaon correlations in 200 GeV Au+Au collisions are fitted with Lévy distributions in bins of transverse mass and centrality. The fitted Lévy exponent differs significantly from the Gaussian and Cauchy cases, with no significant mass or centrality dependence, while the Lévy scale decreases with transverse mass. Results are compared with pion measurements.",
+      "summary": "PHENIX kaon correlations constrain non-Gaussian source shapes and enable species comparisons.",
+      "assessment": "Mixed to strong: acceptable fits, Coulomb correction, mixed-event backgrounds and selection and fit-range systematic variations support the analysis. Limited statistics prevent a decisive pion–kaon comparison or a test of predicted species differences; the 1D spherical source and background assumptions limit interpretation. The scale is not an RMS radius, and non-Gaussianity is not evidence by itself for a QCD critical point.",
+      "assessment_label": "mixed"
+    }
+  ]
+}
