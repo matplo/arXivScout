@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-25",
+  "path": "reports/2026-12-25.html",
+  "summary": "Lee-Yang-zero finite-size scaling, nuclear DVCS sensitivity to jet-transport profiles, and structural bias in autoregressive equilibrium samplers. Latest announcement papers were submitted approximately 30.5 to 47 hours before the run, outside a strict 24-hour submission window.",
+  "keywords": [
+    "Lee-Yang zeros",
+    "jet transport",
+    "nuclear DVCS",
+    "autoregressive sampling",
+    "hidden bias"
+  ],
+  "arxiv_ids": [
+    "2612.40821",
+    "2612.39785",
+    "2612.40083"
+  ],
+  "total_paper_count": 3,
+  "represented_categories": [
+    "Theory",
+    "Phenomenology",
+    "AI/ML use"
+  ],
+  "strongest_paper": "2612.40083: autoregressive sampler bias and geometric memory",
+  "caution_count": 0,
+  "papers": [
+    {
+      "id": "2612.40821",
+      "title": "Locating critical point in heavy-quark QCD through Lee-Yang zeros",
+      "authors": "Tatsuya Wada, Masakiyo Kitazawa, Kazuyuki Kanaya",
+      "category": "Theory",
+      "tags": [
+        "Lee-Yang zeros",
+        "heavy-quark QCD",
+        "finite-size scaling"
+      ],
+      "abstract": "Lattice Monte Carlo simulations use Lee-Yang-zero ratios and a hopping-parameter expansion to locate the finite-temperature heavy-quark critical point. Finite-size corrections are important and the extrapolated result agrees within statistics with a previous Binder-cumulant determination.",
+      "summary": "A cross-check of critical-point methodology using finite-size scaling on lattices with aspect ratios up to 18.",
+      "assessment": "Useful methodological cross-check, not a determination of the physical finite-density QCD critical point. The calculation uses heavy quarks and one temporal lattice extent, Nt=6; continuum and physical-mass extrapolations are not demonstrated.",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.39785",
+      "title": "Connecting Nuclear Tomography to Jet Transport",
+      "authors": "John Terry, Ivan Vitev",
+      "category": "Phenomenology",
+      "tags": [
+        "jet transport",
+        "nuclear DVCS",
+        "EIC",
+        "spatial dependence"
+      ],
+      "abstract": "The authors connect the spatial dependence of the cold-nuclear jet transport coefficient to nuclear-enhanced rescattering corrections in coherent deeply virtual Compton scattering, proposing that diffraction patterns at the EIC can test spatial profiles.",
+      "summary": "An EIC proposal for testing the spatial profile of cold nuclear matter jet transport.",
+      "assessment": "A concrete observable for a significant assumption in jet transport, but it remains a model-based proposal rather than a measurement. Cold-nucleus constraints do not directly establish the corresponding spatial dependence in hot QGP.",
+      "assessment_label": "mixed"
+    },
+    {
+      "id": "2612.40083",
+      "title": "Geometric Memory Thresholds and Hidden Bias in Learning Equilibrium States",
+      "authors": "Tae-Geun Kim-Morgen, Lingxiao Wang, Guo-Liang Ma",
+      "category": "AI/ML use",
+      "tags": [
+        "autoregressive samplers",
+        "hidden bias",
+        "Ising model",
+        "lattice simulations"
+      ],
+      "abstract": "For finite-state systems with finite energies the paper relates exact finite-memory autoregressive representation to interaction bond spans, and studies hidden structural errors in learned equilibrium samplers. On a 12-cubed Ising lattice the authors report effective sample size above 0.9 and reweighted critical exponents consistent with Wolff simulations at tested sizes.",
+      "summary": "Theoretical and numerical evidence that familiar sampler diagnostics can miss structural bias.",
+      "assessment": "The theorem, diagnostic and Wolff comparison make this a substantive methodological contribution. Results are for finite-state spin systems and restricted autoregressive architectures; transfer to continuous gauge fields or full lattice QCD remains untested.",
+      "assessment_label": "strong"
+    }
+  ]
+}
