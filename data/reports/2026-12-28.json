@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "path": "reports/2026-12-28.html",
+  "summary": "No qualifying paper could be verified in the 24-hour window ending 18:07 UTC on December 28. Accessible arXiv category listings still show the December 25 batch; this is a coverage-limited result, not evidence of no relevant submissions.",
+  "keywords": [
+    "heavy-ion physics",
+    "physics machine learning",
+    "announcement lag",
+    "no verified new selection"
+  ],
+  "arxiv_ids": [],
+  "total_paper_count": 0,
+  "represented_categories": [],
+  "strongest_paper": null,
+  "caution_count": 0,
+  "papers": []
+}
