@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-29",
+  "path": "reports/2026-12-29.html",
+  "summary": "Differential radial-flow fluctuations, cold-nuclear-matter corrections to Drell-Yan, fixed-target detector performance, and density-hash triggers. The selection combines the December 29 arXiv announcement with explicit submission-time caveats.",
+  "keywords": [
+    "radial-flow fluctuations",
+    "Drell-Yan background",
+    "fixed-target performance",
+    "density-hash triggering"
+  ],
+  "arxiv_ids": [
+    "2612.45287",
+    "2612.44472",
+    "2612.44458",
+    "2612.44161"
+  ],
+  "total_paper_count": 4,
+  "represented_categories": [
+    "Theory",
+    "Phenomenology",
+    "Experiment",
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.45287: controlled AMPT comparison of scattering angular dependence",
+  "caution_count": 0,
+  "papers": [
+    {
+      "title": "Sensitivity of transverse-momentum-differential radial-flow fluctuations to partonic scattering dynamics",
+      "short_authors": "Bappaditya Mondal, Bedangadas Mohanty",
+      "arxiv_id": "2612.45287",
+      "category": "Theory",
+      "tags": [
+        "radial-flow fluctuations",
+        "AMPT",
+        "partonic scattering"
+      ],
+      "assessment": "strong, model-dependent",
+      "abstract": "AMPT simulations of Au+Au at 200 GeV test the response of differential radial-flow fluctuations to partonic and hadronic scattering. Equal total partonic cross sections with different angular distributions give similar spectra but substantially different fluctuation responses.",
+      "summary": "Changing the scattering angle distribution at fixed 15 mb nominal cross section changes v0(pT) substantially while leaving mean spectra similar. The observable could add information on transport beyond ordinary spectra.",
+      "critical": "A controlled comparison and STAR benchmark make this useful. The result is specific to AMPT; peripheral disagreement remains, and 15 mb is not a measured cross section."
+    },
+    {
+      "title": "Constraining cold-nuclear-matter effects on low-mass Drell-Yan dileptons in nucleus-nucleus collisions from SPS to LHC energies",
+      "short_authors": "Daiki Sekihata, Maurice Coquet",
+      "arxiv_id": "2612.44472",
+      "category": "Phenomenology",
+      "tags": [
+        "Drell-Yan",
+        "dileptons",
+        "cold nuclear matter",
+        "isospin"
+      ],
+      "assessment": "strong, conditional",
+      "abstract": "The authors propose combining proton-proton and proton-nucleus Drell-Yan measurements with calculated isospin corrections to constrain the nucleus-nucleus reference. Perturbative calculations examine the residual double ratio from SPS to LHC energies.",
+      "summary": "The proposed hybrid reference targets the prompt background to thermal and pre-equilibrium dileptons. Isospin corrections matter especially at fixed-target energies; mixed-energy references are less stable.",
+      "critical": "The study compares nuclear PDFs and scale variations. Its practical precision depends on reference measurements and factorization; some PDF predictions become negative at low mass, restricting the perturbative treatment."
+    },
+    {
+      "title": "MPD physics performance studies in the fixed-target Xe+W collisions at sqrt(sNN)=2.87 GeV",
+      "short_authors": "MPD Collaboration",
+      "arxiv_id": "2612.44458",
+      "category": "Experiment",
+      "tags": [
+        "MPD",
+        "fixed target",
+        "detector performance",
+        "dense matter"
+      ],
+      "assessment": "mixed, simulation-based",
+      "abstract": "The MPD Collaboration evaluates fixed-target trigger, acceptance, particle identification, reconstruction, flow and hyperon-polarization capabilities for Xe+W collisions at 2.87 GeV.",
+      "summary": "A broad detector-performance study maps the reach of MPD fixed-target measurements in baryon-rich collisions. It includes identified hadrons, strange particles, light nuclei, flow and polarization.",
+      "critical": "The breadth is valuable for planning, but this is a simulated performance study, not an experimental measurement; achieved precision will depend on operating conditions and systematics."
+    },
+    {
+      "title": "Contrastive Embedding Density Estimation with Locality Sensitive Hashing for Triggering, Targeted and General Searches at the HL-LHC",
+      "short_authors": "Amir Farbin",
+      "arxiv_id": "2612.44161",
+      "category": "AI/ML use in physics",
+      "tags": [
+        "anomaly trigger",
+        "density hashing",
+        "HL-LHC",
+        "Run 3"
+      ],
+      "assessment": "strong, transfer unproven",
+      "abstract": "A contrastively trained representation and locality-sensitive hashing estimate background density for novelty and targeted triggers. Simulated HL-LHC comparisons and tests on recorded Run 3 streams assess capture, computational cost and background stability.",
+      "summary": "In simulated HL-LHC events, density hashing adds unseen signals at fixed trigger bandwidth relative to relaxing a standard menu. Tests on Run 3 zero-bias data examine rate stability and closure, while injected signals remain simulated.",
+      "critical": "Comparisons with alternative estimators and recorded-stream checks are strengths. Discovery-level backgrounds and long-term look-elsewhere effects remain unresolved; transfer to heavy-ion triggering would require centrality-aware training, latency tests and detector-specific validation."
+    }
+  ]
+}
