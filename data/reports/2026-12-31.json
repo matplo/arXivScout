@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-31",
+  "path": "reports/2026-12-31.html",
+  "summary": "Jet-quenching sensitivity to nuclear many-body correlations; fragment flow and spectator dynamics in Sn+Sn; Hamiltonian-informed optimization for neural nuclear states. Key limitations include detector acceptance, medium evolution and scalability.",
+  "keywords": [
+    "jet quenching",
+    "many-body correlations",
+    "fragment flow",
+    "neural quantum states",
+    "optimization"
+  ],
+  "arxiv_ids": [
+    "2612.48982",
+    "2612.49027",
+    "2612.49122"
+  ],
+  "total_paper_count": 3,
+  "represented_categories": [
+    "Theory",
+    "Phenomenology",
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.48982: pair-matched nuclear correlations and jet quenching",
+  "caution_count": 0,
+  "papers": [
+    {
+      "title": "Probing intrinsic nuclear many-body correlations through jet quenching",
+      "short_authors": "Hadi Mehrabpour, Fatemeh Elahi",
+      "arxiv_id": "2612.48982",
+      "category": "Theory",
+      "tags": [
+        "jet quenching",
+        "many-body correlations",
+        "opacity",
+        "nuclear geometry"
+      ],
+      "assessment": "strong conceptual study; model-dependent",
+      "abstract": "The authors derive an opacity-moment hierarchy for additive energy loss and show that nuclear ensembles with identical pair densities and shapes can yield distinguishable loss–ellipticity correlations in four energy-loss models.",
+      "summary": "A jet-loss and soft-flow correlation offers a potential probe of nuclear structure beyond pairs. The pair-matched ensemble design addresses an important degeneracy.",
+      "critical": "The exact hierarchy requires independent nuclei, binary hard production, additive deposition, fixed impact parameter and straight trajectories. The four loss models are not a confidence interval; hydrodynamics, medium response and detector effects are not included. Submitted 30 December 17:55 UTC, about 24 hours 12 minutes before the scheduled run."
+    },
+    {
+      "title": "Azimuthal asymmetries of nuclei produced in nucleus-nucleus collisions at intermediate energies",
+      "short_authors": "Riza Ogul, Nihal Buyukcizmeci, Alexander Botvina, Tom Reichert, Marcus Bleicher",
+      "arxiv_id": "2612.49027",
+      "category": "Phenomenology",
+      "tags": [
+        "Sn+Sn",
+        "fragment production",
+        "directed flow",
+        "elliptic flow"
+      ],
+      "assessment": "mixed; useful physical interpretation",
+      "abstract": "The authors combine UrQMD and the Statistical Multifragmentation Model to study light-nucleus production and azimuthal asymmetries in 108Sn+112Sn collisions at 270 MeV per nucleon, comparing calculations with experimental measurements.",
+      "summary": "The calculation connects fragment directed and elliptic flow to spectator residues and subsequent interactions. It offers a physically motivated interpretation for intermediate-energy collision data.",
+      "critical": "Agreement with data is qualitative; the precise experimental acceptance filter was unavailable, and the authors cannot select a realistic nucleon interaction from their comparisons."
+    },
+    {
+      "title": "Accelerating Neural Quantum States learning with Hamiltonian geometry",
+      "short_authors": "M. Drissi, J. Rozalén Sarmiento, A. Rios",
+      "arxiv_id": "2612.49122",
+      "category": "AI/ML use in physics",
+      "tags": [
+        "neural quantum states",
+        "nuclear many-body",
+        "optimization",
+        "Hamiltonian geometry"
+      ],
+      "assessment": "strong benchmark; limited system size",
+      "abstract": "The authors introduce an optimization geometry informed by the Hamiltonian and test decisional gradient descent against stochastic reconfiguration for spin lattices and continuous nuclear systems, reporting faster and more robust convergence.",
+      "summary": "For deuterium, tritium, helium-4 and lithium-6, reported convergence wall-time ratios relative to stochastic reconfiguration range from 0.10 to 0.72, with comparable final energies. The method may accelerate neural many-body nuclear structure calculations relevant to collision initial conditions, but that downstream application is not demonstrated.",
+      "critical": "The paper reports repeated seeds, tuned hyperparameters and wall-time comparisons, strengthening the evidence beyond iteration counts. Timings use specific dense implementations and a single GPU, with no demonstration for heavy nuclei or collision observables."
+    }
+  ]
+}
