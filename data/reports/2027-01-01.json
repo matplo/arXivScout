@@ -1,0 +1,75 @@
+{
+  "date": "2027-01-01",
+  "path": "reports/2027-01-01.html",
+  "summary": "Directed flow and neon geometry; four-nucleon contributions to dense-matter pressure; empirical learning-curve diagnostics for particle-physics analysis. Selected papers are from the latest announcement but were submitted approximately 29–30 hours before the run.",
+  "keywords": [
+    "directed flow",
+    "nuclear structure",
+    "four-nucleon forces",
+    "dense matter",
+    "learning curves"
+  ],
+  "arxiv_ids": [
+    "2612.50323",
+    "2612.50425",
+    "2612.50406"
+  ],
+  "total_paper_count": 3,
+  "represented_categories": [
+    "Phenomenology",
+    "Theory",
+    "AI/ML use in physics"
+  ],
+  "strongest_paper": "2612.50323: directed flow and neon structure in two transport models",
+  "caution_count": 0,
+  "papers": [
+    {
+      "title": "Probing nuclear structure with directed flow in 20Ne+20Ne collisions at √sNN=3 GeV",
+      "short_authors": "Jing Gu, Jinhui Chen, Jie Zhao",
+      "arxiv_id": "2612.50323",
+      "category": "Phenomenology",
+      "tags": [
+        "directed flow",
+        "neon collisions",
+        "nuclear deformation",
+        "cluster structure"
+      ],
+      "assessment": "mixed, promising two-model study",
+      "abstract": "The authors compare directed flow for spherical, deformed and five-alpha clustered neon in UrQMD at 3 and 200 GeV, with a complementary JAM calculation at 3 GeV.",
+      "summary": "At 3 GeV, deformed and clustered geometries reduce directed-flow signals relative to spherical neon; JAM reproduces the qualitative trend. Low-energy v1 could complement higher-energy geometry probes.",
+      "critical": "This is a model prediction, not an experimental result or a unique measurement of alpha clustering. The comparison does not establish separation of clustering from deformation or quantify all transport and experimental systematics. Submitted December 31 at 12:00 UTC, approximately 30 hours before this run."
+    },
+    {
+      "title": "Are Four-Nucleon Forces Negligible in Ab Initio Nuclear Calculations?",
+      "short_authors": "Xin Zhen, Rongzhe Hu, Junchen Pei, Furong Xu",
+      "arxiv_id": "2612.50425",
+      "category": "Theory",
+      "tags": [
+        "four-nucleon forces",
+        "equation of state",
+        "dense nuclear matter",
+        "symmetry energy"
+      ],
+      "assessment": "important, model and truncation dependent",
+      "abstract": "A chiral effective-field-theory calculation studies in-medium correlations from four-nucleon forces in nuclear matter and their effect on the equation of state.",
+      "summary": "The authors report that four-nucleon terms increase symmetric-matter pressure by up to 38% near twice saturation density and soften the high-density symmetry energy. This may affect comparisons with heavy-ion constraints.",
+      "critical": "The 38% is a result within the chosen interactions and many-body treatment, not a measured shift or a universal correction. High-density EFT and many-body truncation uncertainties warrant scrutiny. Submitted December 31 at 13:02 UTC, about 29 hours before this run."
+    },
+    {
+      "title": "AI Scaling as a Diagnostic Approach for Scientific Data Analysis",
+      "short_authors": "Yuexin Wang, Manlin Chang, Chao Yang, Yongfeng Zhu, Hengkui Wu, Manqi Ruan",
+      "arxiv_id": "2612.50406",
+      "category": "AI/ML use in physics",
+      "tags": [
+        "learning curves",
+        "training sample size",
+        "jet classification",
+        "reconstruction"
+      ],
+      "assessment": "useful diagnostic; empirical",
+      "abstract": "The study examines model performance versus training sample size and training duration across six cosmic-ray and particle-physics benchmark tasks, including classification, grouping and regression.",
+      "summary": "Across 35 learning curves, an empirical fit yields median R² 0.967; saturation varies by task and metric. The diagnostic can guide simulation budgets for jet tagging and reconstruction, including heavy-ion applications.",
+      "critical": "A good descriptive fit is not proof of a universal scaling law or a reliable extrapolation. Some neutral-pion curves rise in two stages, so an apparent plateau can be misleading. Transfer to heavy-ion conditions remains untested. Submitted December 31 at 12:50 UTC, about 29 hours before this run."
+    }
+  ]
+}
